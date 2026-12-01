@@ -1,8 +1,8 @@
-# SUBMIT NOW — 2026-11-30
+# SUBMIT NOW — 2026-12-01
 
 Window is OPEN. Submit company ATS only (never Easy Apply). Proof required.
 
-Ready-submits report: `/workspace/reports/2026-11-30/READY_SUBMITS.md`
+Ready-submits report: `/workspace/reports/2026-12-01/READY_SUBMITS.md`
 
 ## MongoDB — Senior Software Engineer, Database Integration & Observability
 - Ready now: **False**
