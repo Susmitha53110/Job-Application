@@ -1,19 +1,21 @@
-# Status — 2026-12-02 (morning)
+# Status — 2026-12-02 (noon closeout)
 
-Window: **OPEN** (08:00–12:00 America/Chicago).
+Window: **CLOSED** (after 12:00 America/Chicago). Idle until next 08:00 CT.
 
 ## Scoreboard
-- Applied: **0** confirmed so far today
-- Needs me: **Mercury (9.8)** · **Samsara (10.0)** · **Bluesight (10.0)** · **Claritas (9.1)**
-- Succeeded vs asked: **0 / 20–25** (in progress)
+| Metric | Count |
+|--------|------:|
+| Applied (confirmed) | **0** |
+| Unconfirmed | **0** |
+| Needs me | **4** |
+| Succeeded vs asked | **0 / 20–25** |
 
 ## Needs you
-1. **Mercury — Senior Data Engineer (9.8)** — Greenhouse reCAPTCHA *(new today)*  
+1. **Mercury — Senior Data Engineer (9.8)** — Greenhouse reCAPTCHA  
    https://job-boards.greenhouse.io/mercury/jobs/6275936004  
-   Resume: `reports/2026-12-02/for-susmitha/Susmitha_Mercury_Senior_Data_Engineer.docx`  
-   Answers: sponsorship=**No** · work from=Austin, Texas · Why Mercury filled · LinkedIn filled
+   Resume: `reports/2026-12-02/for-susmitha/Susmitha_Mercury_Senior_Data_Engineer.docx`
 
-2. **Samsara — Data Engineer (10.0)** — Greenhouse reCAPTCHA/location  
+2. **Samsara — Data Engineer (10.0)** — Greenhouse reCAPTCHA  
    https://job-boards.greenhouse.io/embed/job_app?for=samsara&token=8141959  
    Resume: `reports/2026-12-02/for-susmitha/Susmitha_Samsara_Data_Engineer.docx`
 
@@ -23,14 +25,8 @@ Window: **OPEN** (08:00–12:00 America/Chicago).
 
 4. **Claritas Rx — Data Engineer (9.1)** — Workable Submit  
    https://apply.workable.com/claritasrx/j/A4D4F1CE37/apply  
-   Resume: `reports/2026-12-02/for-susmitha/Susmitha_Claritas_Rx_Data_Engineer.docx`  
-   Sponsorship = **No**
-
-## Skipped highlights
-- Already applied queue; wrong-title; below-8.5 (Self Financial 8.3, CodePath 7.3, Jobgether 8.2)
-- SpaceX ITAR/clearance · Jobgether standing skip · Optum excluded
-- Oddball not in today's ready queue
+   Resume: `reports/2026-12-02/for-susmitha/Susmitha_Claritas_Rx_Data_Engineer.docx`
 
 ## Timer
-- Single 8am CT daily timer retained (~Dec 7)
-- Noon CT one-shot armed
+- Single 8am CT daily timer retained (`start-at-8am-ct-every-day`, expires ~Dec 7)
+- Noon one-shot done; no applies outside window
