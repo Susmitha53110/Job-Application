@@ -8,8 +8,8 @@
 - daily_schedule_active: true
 - ramp_day: 2
 - daily_limit: 25
-- last_run_date: 2026-12-01
-- last_run_summary: "daily_apply 2026-12-01: window=True; salary=set; hunt=33; ready=13; needs_me=6"
+- last_run_date: 2026-12-02
+- last_run_summary: "daily_apply 2026-12-02: window=True; salary=set; hunt=24; ready=9; needs_me=5"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"
