@@ -1,11 +1,13 @@
-# Status — 2026-12-06 (morning)
+# Status — 2026-12-06 (noon closeout)
 
-Window: **OPEN** (08:00–12:00 America/Chicago).
+Window: **CLOSED** (outside 08:00–12:00 America/Chicago). Idle until next 8:00 AM CT.
 
 ## Scoreboard
-- Applied: **0** confirmed so far today
+- Applied: **0** confirmed
+- Unconfirmed: **0**
+- Skipped: **29**
 - Needs me: **Mercury (9.8)** · **Samsara (10.0)** · **Bluesight (10.0)** · **Claritas (9.1)**
-- Succeeded vs asked: **0 / 20–25** (in progress)
+- Succeeded vs asked: **0 / 20–25**
 
 ## Needs you
 1. **Mercury — Senior Data Engineer (9.8)** — Greenhouse reCAPTCHA  
@@ -30,9 +32,9 @@ Window: **OPEN** (08:00–12:00 America/Chicago).
 ## Skipped highlights
 - Already applied queue; wrong-title (Komodo/SoFi/Instacart/parallel Analytics)
 - Podium DE **6.6** · lumin-digital MLOps/DE **7.0** · Jobgether Sr DE **8.2** — below 8.5
-- parallel GTM Data Engineer (9.7) — SF/Palo Alto onsite (not US remote / Austin)
+- parallel GTM Data Engineer (9.7) — SF/Palo Alto onsite only
 - Jobgether standing skip
 
-## Timer
-- Single 8am CT daily timer active (expires ~2026-12-11)
-- Noon CT one-shot armed
+## Timers
+- Exactly one 8am CT daily timer active (expires ~2026-12-11)
+- Noon closeout complete — idle
