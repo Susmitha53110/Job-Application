@@ -1,11 +1,13 @@
-# Status — 2026-12-10 (morning)
+# Status — 2026-12-10 (noon closeout)
 
-Window: **OPEN** (08:00–12:00 America/Chicago).
+Window: **CLOSED** (outside 08:00–12:00 America/Chicago). Idle until next 8:00 AM CT.
 
 ## Scoreboard
-- Applied: **0** confirmed so far today
+- Applied: **0** confirmed
+- Unconfirmed: **0**
+- Skipped: **31**
 - Needs me: **Bluesight (10.0)** · **Claritas (9.1)**
-- Succeeded vs asked: **0 / 20–25** (in progress)
+- Succeeded vs asked: **0 / 20–25**
 
 ## Needs you
 1. **Bluesight — Data Engineer (10.0)** — Lever hCaptcha  
@@ -17,15 +19,14 @@ Window: **OPEN** (08:00–12:00 America/Chicago).
    Resume: `reports/2026-12-10/for-susmitha/Susmitha_Claritas_Rx_Data_Engineer.docx`  
    Sponsorship=**No**
 
-## Closed / dropped from needs-me
-- **Mercury 6275936004** — page now shows *Senior Software Engineer, Data Platform* (not DE/Senior DE)
-- **Samsara 8141959** — page now shows *Senior Software Engineer - Data Platform* (not DE)
-- **Samsara 7922530 Senior Data Engineer Remote US** — score 10.0 but **age fail-closed** (`first_published=2026-06-09`)
+## Dropped today
+- Mercury / old Samsara DE URLs retitled away from DE/Senior DE
+- New Samsara Sr DE 7922530 aged out (first published June 2026)
 
 ## Skipped highlights
 - Already applied queue; wrong-title/seniority; Jobgether; Builtin 0.0
 - parallel GTM Data Engineer — SF/Palo Alto onsite only
 
-## Timer
-- Single 8am CT daily timer active (expires ~2026-12-14) — re-subscribe near expiry
-- Noon CT one-shot armed
+## Timers
+- Exactly one 8am CT daily timer active (expires ~2026-12-17)
+- Noon closeout complete — idle
