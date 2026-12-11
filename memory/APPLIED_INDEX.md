@@ -2253,3 +2253,54 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-10 | Samsara | Senior Data Engineer | https://job-boards.greenhouse.io/samsara/jobs/7922530 | skipped: age fail-closed first_published=2026-06-09 (score_b=10.0)
 2026-12-10 | bluesight | Data Engineer | https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9 | needs-me: Lever hCaptcha
 2026-12-10 | Claritas Rx | Data Engineer | https://apply.workable.com/claritasrx/j/A4D4F1CE37/apply | needs-me: Workable Submit
+2026-12-11 | Databricks | Specialist Solutions Architect - Data Engineering (Digital Native Business) | https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002 | dry-run
+2026-12-11 | Reddit | Staff People Analytics Engineer | https://job-boards.greenhouse.io/reddit/jobs/8444915 | dry-run
+2026-12-11 | Omada Health | Senior Engineering Manager, Data Engineering | https://job-boards.greenhouse.io/omadahealth/jobs/8464626 | dry-run
+2026-12-11 | Komodo Health | Senior Data Platform Engineer | https://job-boards.greenhouse.io/komodohealth/jobs/8970672002 | dry-run
+2026-12-11 | Instacart | Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team | https://instacart.careers/job/?gh_jid=8444149 | dry-run
+2026-12-11 | Coinbase | Data Analytics Engineer | https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396 | dry-run
+2026-12-11 | Coinbase | Staff Software Engineer, Data Platform | https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697 | dry-run
+2026-12-11 | Podium | Data Engineer | https://job-boards.greenhouse.io/podium81/jobs/8439924 | dry-run
+2026-12-11 | Air | Senior Data Platform Engineer | https://job-boards.greenhouse.io/air/jobs/4531372009 | dry-run
+2026-12-11 | clera | Senior Data Integration Engineer | https://jobs.ashbyhq.com/Clera/f0596379-5988-47e5-a4ca-bddc4f4c91f1 | dry-run
+2026-12-11 | lumin-digital | Senior MLOps/Data Engineer | https://jobs.ashbyhq.com/lumin-digital/0c08e68a-c544-4d74-9f8f-5c2b05f7d2c0 | dry-run
+2026-12-11 | parallel | GTM Data Engineer | https://jobs.ashbyhq.com/parallel/b73a7d23-9901-4c28-aefc-67bca23e88e1 | dry-run
+2026-12-11 | aboon | Founding Data & Analytics Engineer | https://jobs.ashbyhq.com/aboon/38d9a85f-fdac-4991-8797-086f58701e1c | dry-run
+2026-12-11 | jobgether | Data Engineer, Qolo | https://jobs.lever.co/jobgether/ff8a54f4-b6fe-4284-ba29-7911bcc8d8c3 | dry-run
+2026-12-11 | jobgether | Senior Analytics Engineer - (Contract) | https://jobs.lever.co/jobgether/9ea24773-03cf-4cfc-9093-88cb914aeacd | dry-run
+2026-12-11 | jobgether | Senior Analytics Engineer - Marketing | https://jobs.lever.co/jobgether/5e9a02c3-1636-4131-b63e-6da40ace0170 | dry-run
+2026-12-11 | jobgether | Senior Data Engineer (Snowflake, Salesforce) | https://jobs.lever.co/jobgether/f5068793-5252-4c23-ac52-ea6810c9e214 | dry-run
+2026-12-11 | Oura | Senior Data Engineer, Marketing | https://builtin.com/job/senior-data-engineer-marketing/13159130 | dry-run
+2026-12-11 | Hitachi | Senior Data Engineer, Professional Services | https://builtin.com/job/senior-data-engineer-professional-services/13179363 | dry-run
+2026-12-11 | Icf | Senior Data Engineer - Remote (USA) | https://builtin.com/job/senior-data-engineer-remote-usa/13122631 | dry-run
+2026-12-11 | Vivsoft Technologies | Senior Data Engineer (Top Secret) | https://builtin.com/job/senior-data-engineer-top-secret/13160525 | dry-run
+2026-12-11 | Aquia Inc | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13156066 | dry-run
+2026-12-11 | Vivsoft Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13160520 | dry-run
+2026-12-11 | Mozilla | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13170065 | dry-run
+2026-12-11 | Smithrx | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13177929 | dry-run
+2026-12-11 | Aura | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13180997 | dry-run
+2026-12-11 | Citizens | Sr Data Engineer MDM-Customer 360 | https://builtin.com/job/sr-data-engineer-mdm-customer-360/13141092 | dry-run
+2026-12-11 | Nbcuniversal | Sr. Data Engineer | https://builtin.com/job/sr-data-engineer/12823078 | dry-run
+2026-12-11 | Anduril Industries | Production Master Data Engineer | https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007 | needs-me
+2026-12-11 | Talkiatry | Analytics Engineer | https://jobs.ashbyhq.com/talkiatry/75a5f6d7-bf9f-40a5-bde3-87e2d8ff8ad3 | needs-me
+2026-12-11 | Databricks | Specialist Solutions Architect - Data Engineering (Digital Native Business) | https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002 | dry-run
+2026-12-11 | Podium | Data Engineer | https://job-boards.greenhouse.io/podium81/jobs/8439924 | dry-run
+2026-12-11 | lumin-digital | Senior MLOps/Data Engineer | https://jobs.ashbyhq.com/lumin-digital/0c08e68a-c544-4d74-9f8f-5c2b05f7d2c0 | dry-run
+2026-12-11 | parallel | GTM Data Engineer | https://jobs.ashbyhq.com/parallel/b73a7d23-9901-4c28-aefc-67bca23e88e1 | dry-run
+2026-12-11 | jobgether | Data Engineer, Qolo | https://jobs.lever.co/jobgether/ff8a54f4-b6fe-4284-ba29-7911bcc8d8c3 | dry-run
+2026-12-11 | jobgether | Senior Data Engineer (Snowflake, Salesforce) | https://jobs.lever.co/jobgether/f5068793-5252-4c23-ac52-ea6810c9e214 | dry-run
+2026-12-11 | Oura | Senior Data Engineer, Marketing | https://builtin.com/job/senior-data-engineer-marketing/13159130 | dry-run
+2026-12-11 | Hitachi | Senior Data Engineer, Professional Services | https://builtin.com/job/senior-data-engineer-professional-services/13179363 | dry-run
+2026-12-11 | Icf | Senior Data Engineer - Remote (USA) | https://builtin.com/job/senior-data-engineer-remote-usa/13122631 | dry-run
+2026-12-11 | Vivsoft Technologies | Senior Data Engineer (Top Secret) | https://builtin.com/job/senior-data-engineer-top-secret/13160525 | dry-run
+2026-12-11 | Aquia Inc | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13156066 | dry-run
+2026-12-11 | Vivsoft Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13160520 | dry-run
+2026-12-11 | Mozilla | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13170065 | dry-run
+2026-12-11 | Smithrx | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13177929 | dry-run
+2026-12-11 | Aura | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13180997 | dry-run
+2026-12-11 | Citizens | Sr Data Engineer MDM-Customer 360 | https://builtin.com/job/sr-data-engineer-mdm-customer-360/13141092 | skipped: excluded company
+2026-12-11 | Nbcuniversal | Sr. Data Engineer | https://builtin.com/job/sr-data-engineer/12823078 | dry-run
+2026-12-11 | Databricks | Specialist Solutions Architect - Data Engineering (Digital Native Business) | https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002 | needs-me
+2026-12-11 | parallel | GTM Data Engineer | https://jobs.ashbyhq.com/parallel/b73a7d23-9901-4c28-aefc-67bca23e88e1 | needs-me
+2026-12-11 | bluesight | Data Engineer | https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9 | needs-me: Lever hCaptcha
+2026-12-11 | Claritas Rx | Data Engineer | https://apply.workable.com/claritasrx/j/A4D4F1CE37/apply | needs-me: Workable Submit
