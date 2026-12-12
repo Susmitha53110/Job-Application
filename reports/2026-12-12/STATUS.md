@@ -1,11 +1,13 @@
-# Status — 2026-12-12 (morning)
+# Status — 2026-12-12 (noon closeout)
 
-Window: **OPEN** (08:00–12:00 America/Chicago).
+Window: **CLOSED** (outside 08:00–12:00 America/Chicago). Idle until next 8:00 AM CT.
 
 ## Scoreboard
-- Applied: **0** confirmed so far today
+- Applied: **0** confirmed
+- Unconfirmed: **0**
+- Skipped: **31**
 - Needs me: **Bluesight (10.0)** · **Claritas (9.1)**
-- Succeeded vs asked: **0 / 20–25** (in progress)
+- Succeeded vs asked: **0 / 20–25**
 
 ## Needs you
 1. **Bluesight — Data Engineer (10.0)** — Lever hCaptcha  
@@ -22,6 +24,6 @@ Window: **OPEN** (08:00–12:00 America/Chicago).
 - Podium DE **6.6** · lumin-digital **7.0** · Jobgether DE **8.2** — below 8.5
 - Samsara Sr DE age-gated · parallel GTM SF/Palo Alto onsite
 
-## Timer
-- Single 8am CT daily timer active (expires ~2026-12-17)
-- Noon CT one-shot armed
+## Timers
+- Exactly one 8am CT daily timer active (expires ~2026-12-17)
+- Noon closeout complete — idle
