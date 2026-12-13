@@ -8,8 +8,8 @@
 - daily_schedule_active: true
 - ramp_day: 2
 - daily_limit: 25
-- last_run_date: 2026-12-12
-- last_run_summary: "daily_apply 2026-12-12: window=True; salary=set; hunt=21; ready=15; needs_me=5"
+- last_run_date: 2026-12-13
+- last_run_summary: "daily_apply 2026-12-13: window=True; salary=set; hunt=20; ready=15; needs_me=5"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"
@@ -24,7 +24,7 @@
 - linkedin: https://www.linkedin.com/in/susmitha-dodla-a05ab92b8
 - sponsorship_answer: "No"
 - applications_requested_today: 25
-- applications_succeeded_today: 1
+- applications_succeeded_today: 0
 - candidate_name: Susmitha Chowdary
 - work_authorization: F1-OPT
 - min_pay_usd: 120000
