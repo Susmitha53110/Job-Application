@@ -1,6 +1,6 @@
-# Status — 2026-12-14 (morning)
+# Status — 2026-12-14 (noon closeout)
 
-Window: **OPEN** (08:00–12:00 America/Chicago). Hunt complete; noon closeout armed.
+Window: **CLOSED** (outside 08:00–12:00 America/Chicago). Idle until next 8:00 AM CT.
 
 ## Scoreboard
 - Applied: **0** confirmed
@@ -23,8 +23,7 @@ Window: **OPEN** (08:00–12:00 America/Chicago). Hunt complete; noon closeout a
 - Already-applied queue; wrong-title/seniority; Jobgether; Builtin 0.0
 - lumin-digital **7.0** · Jobgether DE **8.2** · aboon **7.8** — below 8.5
 - Samsara Sr DE age-gated · parallel GTM SF/Palo Alto onsite
-- Databricks Solutions Architect form-not-found (wrong title path)
 
 ## Timers
-- Exactly one 8am CT daily timer (refreshed; was near ~2026-12-17 expiry)
-- Noon CT closeout timer armed (`noon-ct-status-report-dec14`)
+- Exactly one 8am CT daily timer active (expires ~2026-12-21)
+- Noon closeout complete — idle
