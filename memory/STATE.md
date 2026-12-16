@@ -8,8 +8,8 @@
 - daily_schedule_active: true
 - ramp_day: 2
 - daily_limit: 25
-- last_run_date: 2026-12-15
-- last_run_summary: "daily_apply 2026-12-15: window=True; applied=0; Claritas DE closed; Bluesight needs-me; Claritas Sr DE 8.4 skip"
+- last_run_date: 2026-12-16
+- last_run_summary: "daily_apply 2026-12-16: window=True; applied=0; Bluesight needs-me; Claritas DE closed; Optum excluded"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"

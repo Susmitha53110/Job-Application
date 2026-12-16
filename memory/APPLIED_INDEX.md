@@ -2444,3 +2444,33 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-15 | Claritas Rx | Data Engineer | https://apply.workable.com/claritasrx/j/A4D4F1CE37/apply | closed: job 404 / removed from Workable board
 2026-12-15 | Claritas Rx | Senior Data Engineer, Customer Engineering | https://apply.workable.com/j/3CE8BFE5B0/apply | skipped: honest score (b)=8.4/10 below 8.5; years dealbreaker 10+
 2026-12-15 | Bluesight | Data Engineer | https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply | needs-me: Lever hCaptcha (still open)
+2026-12-16 | Reddit | Staff People Analytics Engineer | https://job-boards.greenhouse.io/reddit/jobs/8444915 | dry-run
+2026-12-16 | Omada Health | Senior Engineering Manager, Data Engineering | https://job-boards.greenhouse.io/omadahealth/jobs/8464626 | dry-run
+2026-12-16 | SoFi | Staff Software Engineer, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8236399003?gh_jid=8236399003 | dry-run
+2026-12-16 | SoFi | Staff Technical Project Manager, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8235926003?gh_jid=8235926003 | dry-run
+2026-12-16 | Coinbase | Data Analytics Engineer | https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396 | dry-run
+2026-12-16 | Coinbase | Staff Software Engineer, Data Platform | https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697 | dry-run
+2026-12-16 | clera | Senior Data Integration Engineer | https://jobs.ashbyhq.com/Clera/f0596379-5988-47e5-a4ca-bddc4f4c91f1 | dry-run
+2026-12-16 | aboon | Founding Data & Analytics Engineer | https://jobs.ashbyhq.com/aboon/38d9a85f-fdac-4991-8797-086f58701e1c | dry-run
+2026-12-16 | jobgether | Senior Data Engineer (Snowflake, Salesforce) | https://jobs.lever.co/jobgether/f5068793-5252-4c23-ac52-ea6810c9e214 | dry-run
+2026-12-16 | Optum | Data Engineer - Remote | https://builtin.com/job/data-engineer-remote/13522394 | dry-run
+2026-12-16 | Booz Allen Hamilton | Data Engineer | https://builtin.com/job/data-engineer/13593166 | dry-run
+2026-12-16 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | dry-run
+2026-12-16 | Risepoint | Senior Data Engineer - BT | https://builtin.com/job/senior-data-engineer-bt/13341341 | dry-run
+2026-12-16 | Lti Technology Solutions | Senior Data Engineer, Data Platform | https://builtin.com/job/senior-data-engineer-data-platform/13086906 | dry-run
+2026-12-16 | Mozilla | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13170065 | dry-run
+2026-12-16 | Zeta Global | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13198900 | dry-run
+2026-12-16 | Bright Vision Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13346177 | dry-run
+2026-12-16 | Anduril Industries | Production Master Data Engineer | https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007 | needs-me
+2026-12-16 | Talkiatry | Analytics Engineer | https://jobs.ashbyhq.com/talkiatry/75a5f6d7-bf9f-40a5-bde3-87e2d8ff8ad3 | needs-me
+2026-12-16 | jobgether | Senior Data Engineer (Snowflake, Salesforce) | https://jobs.lever.co/jobgether/f5068793-5252-4c23-ac52-ea6810c9e214 | dry-run
+2026-12-16 | Optum | Data Engineer - Remote | https://builtin.com/job/data-engineer-remote/13522394 | skipped: excluded company
+2026-12-16 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | dry-run
+2026-12-16 | Risepoint | Senior Data Engineer - BT | https://builtin.com/job/senior-data-engineer-bt/13341341 | dry-run
+2026-12-16 | Lti Technology Solutions | Senior Data Engineer, Data Platform | https://builtin.com/job/senior-data-engineer-data-platform/13086906 | dry-run
+2026-12-16 | Mozilla | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13170065 | dry-run
+2026-12-16 | Zeta Global | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13198900 | dry-run
+2026-12-16 | Bright Vision Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13346177 | dry-run
+2026-12-16 | Bluesight | Data Engineer | https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply | needs-me: Lever hCaptcha (still open)
+2026-12-16 | Claritas Rx | Data Engineer | https://apply.workable.com/claritasrx/j/A4D4F1CE37/apply | closed (confirmed still absent from Workable board)
+2026-12-16 | Claritas Rx | Senior Data Engineer, Customer Engineering | https://apply.workable.com/j/3CE8BFE5B0/apply | skipped: prior score 8.4 below 8.5; years 10+
