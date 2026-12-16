@@ -1,6 +1,6 @@
-# Status — 2026-12-16 (morning)
+# Status — 2026-12-16 (noon closeout)
 
-Window: **OPEN** (08:00–12:00 America/Chicago). Hunt complete; noon closeout armed.
+Window: **CLOSED** (outside 08:00–12:00 America/Chicago). Idle until next 8:00 AM CT.
 
 ## Scoreboard
 - Applied: **0** confirmed
@@ -17,12 +17,12 @@ Window: **OPEN** (08:00–12:00 America/Chicago). Hunt complete; noon closeout a
 ## Skipped highlights
 - Already-applied queue; wrong-title/seniority; Jobgether; Builtin 0.0
 - Optum DE — excluded company
-- Claritas DE closed · Claritas Sr DE Customer Engineering still below 8.5 (prior 8.4)
+- Claritas DE closed · Claritas Sr DE below 8.5
 - Samsara Sr DE age-gated · SoFi Utah onsite
 
 ## Resume note
-- Waiting on PDF upload of `Susmitha_Chowdary_Optum_citi_resume` — using base resume until then.
+- Waiting on PDF of `Susmitha_Chowdary_Optum_citi_resume` — using base resume until then
 
 ## Timers
 - Exactly one 8am CT daily timer active (expires ~2026-12-21)
-- Noon CT closeout timer armed (`noon-ct-status-report-dec16`)
+- Noon closeout complete — idle
