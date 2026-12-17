@@ -1,6 +1,6 @@
-# Status — 2026-12-17 (morning)
+# Status — 2026-12-17 (noon closeout)
 
-Window: **OPEN** (08:00–12:00 America/Chicago). Hunt complete; noon closeout armed.
+Window: **CLOSED** (outside 08:00–12:00 America/Chicago). Idle until next 8:00 AM CT.
 
 ## Scoreboard
 - Applied: **0** confirmed
@@ -17,12 +17,11 @@ Window: **OPEN** (08:00–12:00 America/Chicago). Hunt complete; noon closeout a
 ## Skipped highlights
 - Already-applied queue; wrong-title/seniority; Jobgether; Builtin 0.0
 - Optum DE — excluded company
-- Samsara Sr DE age-gated (`first_published` 2026-06-09)
-- Podium DE first_published 2026-12-03 — now >10d
+- Samsara Sr DE age-gated · Podium DE >10d
 
 ## Resume note
-- Still waiting on PDF of Optum/Citi final resume — using base
+- Waiting on PDF of Optum/Citi final resume — using base until then
 
 ## Timers
 - Exactly one 8am CT daily timer active (expires ~2026-12-21)
-- Noon CT closeout timer armed (`noon-ct-status-report-dec17`)
+- Noon closeout complete — idle
