@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import html
+import json
 import re
 from dataclasses import asdict
 from datetime import date
@@ -187,6 +188,9 @@ DEFAULT_GH_BOARDS = [
     "codepath",
     "oddball",
     "sonyinteractiveentertainmentglobal",
+    # Boards from 2026-12-18 Builtin → Greenhouse recovery
+    "gomotive",
+    "zetaglobal",
 ]
 
 
@@ -212,6 +216,28 @@ def _strip_html(text: str) -> str:
     text = re.sub(r"(?is)<style.*?>.*?</style>", " ", text)
     text = re.sub(r"(?s)<[^>]+>", " ", text)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def _jobposting_from_html(raw: str) -> dict | None:
+    """Parse JobPosting JSON-LD, including schema.org @graph scripts without ld+json type."""
+    for m in re.finditer(r"<script[^>]*>([\s\S]*?)</script>", raw or "", re.I):
+        blob = (m.group(1) or "").strip()
+        if "JobPosting" not in blob:
+            continue
+        try:
+            ld = json.loads(blob)
+        except Exception:
+            continue
+        nodes: list = []
+        if isinstance(ld, list):
+            nodes = ld
+        elif isinstance(ld, dict):
+            graph = ld.get("@graph")
+            nodes = graph if isinstance(graph, list) else [ld]
+        for node in nodes:
+            if isinstance(node, dict) and "JobPosting" in str(node.get("@type")):
+                return node
+    return None
 
 
 def _title_match(title: str) -> bool:
@@ -601,22 +627,13 @@ def hunt_builtin(*, query: str = "senior data engineer", max_age_days: int = 10,
         )
         apply_url = ats[0].rstrip(".,)") if ats else url
         desc = ""
-        for m in re.finditer(
-            r'<script type="application/ld\+json">([\s\S]*?)</script>', raw
-        ):
-            try:
-                ld = json.loads(m.group(1))
-            except Exception:
-                continue
-            if isinstance(ld, list):
-                for x in ld:
-                    if isinstance(x, dict) and "JobPosting" in str(x.get("@type")):
-                        ld = x
-                        break
-            if isinstance(ld, dict) and "JobPosting" in str(ld.get("@type")):
-                desc = _strip_html(ld.get("description") or "")
-                posted = ld.get("datePosted") or posted
-                break
+        ld = _jobposting_from_html(raw)
+        if ld:
+            desc = _strip_html(ld.get("description") or "")
+            posted = ld.get("datePosted") or posted
+            org = ld.get("hiringOrganization") or {}
+            if isinstance(org, dict) and org.get("name"):
+                company = str(org.get("name")).strip() or company
         remoteish = "Hiring Remotely" in raw or "Remote" in raw[:8000]
         loc = "Remote, United States" if remoteish else "United States"
         if not is_us_work_ok(loc, desc, source="builtin", title=title):

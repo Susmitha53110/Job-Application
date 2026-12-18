@@ -1,8 +1,8 @@
-# SUBMIT NOW — 2026-12-17
+# SUBMIT NOW — 2026-12-18
 
 Window is OPEN. Submit company ATS only (never Easy Apply). Proof required.
 
-Ready-submits report: `/workspace/reports/2026-12-17/READY_SUBMITS.md`
+Ready-submits report: `/workspace/reports/2026-12-18/READY_SUBMITS.md`
 
 ## MongoDB — Senior Software Engineer, Database Integration & Observability
 - Ready now: **False**
@@ -29,4 +29,4 @@ Ready-submits report: `/workspace/reports/2026-12-17/READY_SUBMITS.md`
 - Machinify verification failed: age fail-closed: first_published=2026-11-03T18:23:56-05:00
 
 ## Curve Dental
-- Blocked: Curve job verification failed: HTTP Error 404: Not Found
+- Blocked: Curve job verification failed: HTTP Error 403: Forbidden

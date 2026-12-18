@@ -80,6 +80,20 @@ def test_icims_login_url_pattern():
         and "/login" in "https://careers.example.com/jobs/1".lower()
     )
 
+def test_jobposting_from_graph_script():
+    from agent.ats_hunt import _jobposting_from_html
+
+    html = """
+    <html><script type="application/ld+json">{"@type":"WebSite"}</script>
+    <script>{"@context":"https://schema.org","@graph":[{"@type":"JobPosting","title":"Senior Data Engineer","description":"<p>Build pipelines</p>","datePosted":"2026-12-15"}]}</script>
+    </html>
+    """
+    jp = _jobposting_from_html(html)
+    assert jp is not None
+    assert jp["title"] == "Senior Data Engineer"
+    assert "pipelines" in jp["description"]
+
+
 def test_jsonld_rejects_vietnam_applicant_location():
     from agent.ats_hunt import _jsonld_is_us_eligible
 
