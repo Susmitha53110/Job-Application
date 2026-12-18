@@ -9,7 +9,7 @@
 - ramp_day: 2
 - daily_limit: 25
 - last_run_date: 2026-12-18
-- last_run_summary: "daily_apply 2026-12-18: window=True; applied=0; Builtin JD recovery; needs_me=Bluesight+Motive+HPE"
+- last_run_summary: "noon 2026-12-18: window=False; applied=0; needs_me=Bluesight+Motive+HPE; idle until 8am CT"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"
