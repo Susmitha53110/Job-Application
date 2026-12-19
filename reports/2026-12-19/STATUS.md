@@ -1,11 +1,11 @@
-# Status — 2026-12-19 (morning)
+# Status — 2026-12-19 (noon)
 
-Window: **OPEN** (08:00–12:00 America/Chicago).
+Window: **CLOSED** (08:00–12:00 America/Chicago). Idle until 8:00 AM CT tomorrow.
 
 ## Scoreboard
 - Applied: **0** confirmed
 - Unconfirmed: **0**
-- Skipped: daily hunt skips plus follow-up skips
+- Skipped: **31** daily hunt, plus follow-up skips
 - Needs me: **4**
 - Succeeded vs asked: **0 / 20–25**
 
@@ -24,22 +24,12 @@ Window: **OPEN** (08:00–12:00 America/Chicago).
    Resume: `reports/2026-12-19/for-susmitha/Susmitha_HPE_Senior_Data_Engineer_Data_AI.docx`
 
 ## Closed / dropped
-- **Motive Senior Data Engineer** — Greenhouse posting closed overnight
-- **Claritas Rx Data Engineer** — Workable posting still closed
-
-## Why nothing auto-submitted
-- Last confirmed application remains Humana on 2026-11-27
-- Daily hunt only searches boards already on the list, so Yobi, OpenAI, SmithRx, and OLIPOP were missed until a follow-up web hunt
-- Yobi scored 8.9 and the form was filled; Ashby showed reCAPTCHA on both submit tries
-- OpenAI allows US remote and matches Databricks/Python/Spark, but the form requires an arbitration acknowledgement
-- SmithRx scored 7.4 (Airflow/dbt). OLIPOP first published 2026-11-30, older than 10 days
-- Zeta Senior Data Engineer still fails the honest AdTech/identity/audience check
-- Fidelity Durham in-office; Commerce and Jackson pay floors below $120k; FyerX CA hybrid
-- Builtin JD parser is working again
+- **Motive Senior Data Engineer** — Greenhouse posting closed
+- **Claritas Rx Data Engineer** — Workable posting closed
 
 ## Resume note
 - Using base resume. Optum/Citi final resume PDF still not in the repo.
 
 ## Timers
 - Exactly one 8am CT daily timer
-- Noon closeout armed
+- Noon closeout fired; no more applies today
