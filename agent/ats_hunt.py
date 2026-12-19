@@ -191,6 +191,14 @@ DEFAULT_GH_BOARDS = [
     # Boards from 2026-12-18 Builtin → Greenhouse recovery
     "gomotive",
     "zetaglobal",
+    # Boards from 2026-12-19 live web hunt (missed by prior board list)
+    "smithrx",
+    "mozilla",
+    "robotsandpencils",
+    "olipop",
+    "oscar",
+    "aura798",
+    "lendingtree",
 ]
 
 
@@ -485,6 +493,15 @@ DEFAULT_ASHBY_ORGS = [
     "merge",
     "cohere",
     "langchain",
+    # Boards from 2026-12-19 live web hunt (missed by prior board list)
+    "yobi",
+    "openai",
+    "jellyfish",
+    "socure",
+    "Solace",
+    "beamimpact",
+    "gravie",
+    "bankjoy",
 ]
 
 DEFAULT_RIPPLING_BOARDS = [
