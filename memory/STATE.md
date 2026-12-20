@@ -8,8 +8,8 @@
 - daily_schedule_active: true
 - ramp_day: 2
 - daily_limit: 25
-- last_run_date: 2026-12-19
-- last_run_summary: "noon closeout 2026-12-19: applied=0; needs_me=Yobi+OpenAI+Bluesight+HPE; idle until 8am CT"
+- last_run_date: 2026-12-20
+- last_run_summary: "daily_apply 2026-12-20 morning: applied=0; needs_me=Yobi reCAPTCHA; HPE filled; Bluesight aged out; OpenAI score 8.1"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"

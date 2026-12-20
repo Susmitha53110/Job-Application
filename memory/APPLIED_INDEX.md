@@ -2649,3 +2649,59 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-19 | OLIPOP | Data Engineer | https://job-boards.greenhouse.io/olipop/jobs/8219929003 | skipped: first_published 2026-11-30 older than 10d; also 2+ years Databricks and Entra ID/Key Vault required
 2026-12-19 | Mozilla | Senior Data Engineer | https://job-boards.greenhouse.io/mozilla/jobs/8180982 | skipped: first_published 2026-09-08 older than 10d
 2026-12-19 | Robots and Pencils | Senior Data Engineer | https://job-boards.greenhouse.io/robotsandpencils/jobs/5497844008 | skipped: first_published 2026-12-02 older than 10d
+2026-12-20 | Bluesight | Senior Data Engineer | https://jobs.lever.co/bluesight/eb53be34-14ee-4bec-9edb-bcd65136c989 | dry-run
+2026-12-20 | Toast | Senior Analytics Engineer, Product Analytics  | https://careers.toasttab.com/jobs?gh_jid=8494903 | dry-run
+2026-12-20 | Omada Health | Senior Engineering Manager, Data Engineering | https://job-boards.greenhouse.io/omadahealth/jobs/8464626 | dry-run
+2026-12-20 | BetterHelp | Staff Data Engineer | https://job-boards.greenhouse.io/betterhelpcom/jobs/5510501008 | dry-run
+2026-12-20 | SoFi | Staff Software Engineer, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8236399003?gh_jid=8236399003 | dry-run
+2026-12-20 | SoFi | Staff Technical Project Manager, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8235926003?gh_jid=8235926003 | dry-run
+2026-12-20 | Zeta Global | Lead Data Engineer | https://job-boards.greenhouse.io/zetaglobal/jobs/6290645004 | dry-run
+2026-12-20 | Zeta Global | Senior Data Engineer | https://job-boards.greenhouse.io/zetaglobal/jobs/6290539004 | dry-run
+2026-12-20 | SmithRx | Senior Data Engineer | https://job-boards.greenhouse.io/smithrx/jobs/8978362002 | dry-run
+2026-12-20 | Robots and Pencils | Staff Data Engineer - Semantic Layer/Ontology | https://job-boards.greenhouse.io/robotsandpencils/jobs/5509351008 | dry-run
+2026-12-20 | yobi | Data Engineer - Platform | https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d | dry-run
+2026-12-20 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | dry-run
+2026-12-20 | jobgether | Data Integration Senior Associate | https://jobs.lever.co/jobgether/0f535ebc-2ac4-4191-885a-a64e9bd0e8c6 | dry-run
+2026-12-20 | jobgether | Senior Product Manager – Enterprise Data Platform | https://jobs.lever.co/jobgether/c994983f-ea62-4d59-9c15-dd4e1f74cd3d | dry-run
+2026-12-20 | jobgether | Sr. Manager, Data Engineering | https://jobs.lever.co/jobgether/f167f85f-ab55-4f15-beec-9bca3e2ca2ab | dry-run
+2026-12-20 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://builtin.com/job/senior-data-engineer-data-ai/13633191 | dry-run
+2026-12-20 | Magnite | Senior Data Engineer (Data Platforms & Distributed Processing) | https://builtin.com/job/senior-data-engineer-data-platforms-distributed-processing/13632830 | dry-run
+2026-12-20 | FyerX | Senior Data Engineer – Databricks, PySpark & Unity Catalog | https://builtin.com/job/senior-data-engineer-databricks-pyspark-unity-catalog/13705344 | dry-run
+2026-12-20 | Zoom | Senior Data Engineer (Online Data) | https://builtin.com/job/senior-data-engineer-online-data/13742805 | dry-run
+2026-12-20 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | dry-run
+2026-12-20 | Fidelity Investments | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13687939 | dry-run
+2026-12-20 | Unstonco | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13737070 | dry-run
+2026-12-20 | Parsons Corporation | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13747812 | dry-run
+2026-12-20 | Wellth | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13752730 | dry-run
+2026-12-20 | VinLux Transport | Sr. Data Engineer | https://builtin.com/job/sr-data-engineer/13712127 | dry-run
+2026-12-20 | Anduril Industries | Production Master Data Engineer | https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007 | needs-me
+2026-12-20 | Talkiatry | Analytics Engineer | https://jobs.ashbyhq.com/talkiatry/75a5f6d7-bf9f-40a5-bde3-87e2d8ff8ad3 | needs-me
+2026-12-20 | Zeta Global | Lead Data Engineer | https://job-boards.greenhouse.io/zetaglobal/jobs/6290645004 | dry-run
+2026-12-20 | Zeta Global | Senior Data Engineer | https://job-boards.greenhouse.io/zetaglobal/jobs/6290539004 | dry-run
+2026-12-20 | SmithRx | Senior Data Engineer | https://job-boards.greenhouse.io/smithrx/jobs/8978362002 | dry-run
+2026-12-20 | yobi | Data Engineer - Platform | https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d | dry-run
+2026-12-20 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | dry-run
+2026-12-20 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://builtin.com/job/senior-data-engineer-data-ai/13633191 | dry-run
+2026-12-20 | Magnite | Senior Data Engineer (Data Platforms & Distributed Processing) | https://builtin.com/job/senior-data-engineer-data-platforms-distributed-processing/13632830 | dry-run
+2026-12-20 | FyerX | Senior Data Engineer – Databricks, PySpark & Unity Catalog | https://builtin.com/job/senior-data-engineer-databricks-pyspark-unity-catalog/13705344 | dry-run
+2026-12-20 | Zoom | Senior Data Engineer (Online Data) | https://builtin.com/job/senior-data-engineer-online-data/13742805 | dry-run
+2026-12-20 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | dry-run
+2026-12-20 | Fidelity Investments | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13687944 | dry-run
+2026-12-20 | Unstonco | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13737070 | dry-run
+2026-12-20 | Parsons Corporation | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13747812 | dry-run
+2026-12-20 | Wellth | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13752730 | dry-run
+2026-12-20 | VinLux Transport | Sr. Data Engineer | https://builtin.com/job/sr-data-engineer/13712127 | dry-run
+2026-12-20 | Zeta Global | Lead Data Engineer | https://job-boards.greenhouse.io/zetaglobal/jobs/6290645004 | needs-me
+2026-12-20 | Zeta Global | Senior Data Engineer | https://job-boards.greenhouse.io/zetaglobal/jobs/6290539004 | needs-me
+2026-12-20 | yobi | Data Engineer - Platform | https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d | needs-me
+
+2026-12-20 | yobi | Data Engineer - Platform | https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d | needs-me: Ashby reCAPTCHA after filled submit
+2026-12-20 | Zeta Global | Senior Data Engineer | https://job-boards.greenhouse.io/zetaglobal/jobs/6290539004 | skipped: honest AdTech/identity/audience gap; Lead title also outside DE / Senior DE
+2026-12-20 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | skipped: honest score (b)=8.1/10 below 8.5; arbitration acknowledgement also required
+2026-12-20 | Bluesight | Data Engineer | https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9 | skipped: posted=2026-11-25 older than 10d; pay floor $110,000
+2026-12-20 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://careers.hpe.com/us/en/job/1220013/Senior-Data-Engineer-Data-AI | skipped: posting filled (HTTP 410)
+2026-12-20 | Motive | Senior Data Engineer | https://job-boards.greenhouse.io/gomotive/jobs/8980059002 | skipped: posting closed (Greenhouse redirected to board)
+2026-12-20 | VinLux Transport | Sr. Data Engineer | https://builtin.com/job/sr-data-engineer/13712127 | skipped: Jackson Family Wines listing; pay floor $98,290; SSIS/SSDT
+2026-12-20 | Fidelity Investments | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13687944 | skipped: Durham NC in-office; no sponsorship
+2026-12-20 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | skipped: posted pay $111,000-$138,000 starts below $120k
+2026-12-20 | FyerX | Senior Data Engineer | https://builtin.com/job/senior-data-engineer-databricks-pyspark-unity-catalog/13705344 | skipped: CA hybrid; 7-13 years; pay floor $110,000
