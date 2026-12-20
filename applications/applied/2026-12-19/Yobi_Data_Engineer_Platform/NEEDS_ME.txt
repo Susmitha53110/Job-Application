@@ -1,0 +1,18 @@
+Yobi: Ashby reCAPTCHA after Submit — needs you.
+URL: https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d/application
+Email: dsusmitha55@gmail.com
+Resume: resumes/tailored/2026-12-19/Susmitha_Yobi_Data_Engineer_-_Platform.docx
+Score: 8.9
+Pay: $150K–$200K
+Location: Remote (US + Canada Only)
+Posted: 2026-12-11
+
+Answers already used on the filled form:
+- Name: Susmitha Chowdary
+- Email: dsusmitha55@gmail.com
+- Work authorization: Have an existing visa (e.g. H1B) that may be transferred to new job
+  (F-1 OPT; not citizen/PR; no new visa needed)
+- Projects: At Optum I built a config-driven PySpark ingestion framework that cut new-source onboarding from about two weeks to about four days, and I reduced a claims workflow from about two hours to 75 minutes. At Citi I owned batch Glue and PySpark jobs processing about 5 million payment records per business day and shortened the overnight batch from about five hours to three.
+- Anything else: F-1 OPT; authorized to work in the US; no sponsorship required. Austin, TX. Remote US.
+
+Two submit tries both stopped on reCAPTCHA. No confirmation.
