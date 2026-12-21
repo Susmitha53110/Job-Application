@@ -1,6 +1,6 @@
-# Status — 2026-12-21 (morning)
+# Status — 2026-12-21 (noon)
 
-Window: **OPEN** (08:00–12:00 America/Chicago). Follow-up finished while the window was still open.
+Window: **CLOSED** (08:00–12:00 America/Chicago). Idle until 8:00 AM CT tomorrow.
 
 ## Scoreboard
 - Applied: **0** confirmed
@@ -15,15 +15,16 @@ Window: **OPEN** (08:00–12:00 America/Chicago). Follow-up finished while the w
    https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d/application  
    Resume: `reports/2026-12-21/for-susmitha/Susmitha_Yobi_Data_Engineer_-_Platform.docx`
 
-## Why no confirmed apply today
-- Daily hunt ran at 8:00 AM CT and found 25 roles
-- Yobi scored 8.9, the form was filled, and submit stopped on reCAPTCHA
-- Remaining roles failed title, location, age, pay floor, closed posting, clearance, or honest 8.5 match
-- No application-confirmation email arrived overnight
+## Closed / dropped
+- **HPE Senior Data Engineer, Data & AI** — careers page HTTP 410
+- **Motive Senior Data Engineer** — Greenhouse posting closed
+- **Zeta Global Senior Data Engineer** — required AdTech / identity / audience experience is not on the resume. Lead title is outside Data Engineer / Senior Data Engineer
+- **Jennmar Data Engineer** — Pittsburgh onsite
+- **OpenAI Data Engineer, People Innovation Labs** — today's full JD score is 8.1, below 8.5
 
 ## Resume note
 - Using base resume. Optum/Citi final resume PDF still not in the repo.
 
 ## Timers
 - Exactly one 8am CT daily timer
-- Noon closeout armed for 12:00 CT
+- Noon closeout fired; no more applies today

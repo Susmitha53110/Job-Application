@@ -9,7 +9,7 @@
 - ramp_day: 2
 - daily_limit: 25
 - last_run_date: 2026-12-21
-- last_run_summary: "morning 2026-12-21: applied=0; needs_me=Yobi reCAPTCHA; window still open until 12:00 CT"
+- last_run_summary: "noon closeout 2026-12-21: applied=0; needs_me=Yobi reCAPTCHA; idle until 8am CT"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"
