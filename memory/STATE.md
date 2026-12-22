@@ -8,8 +8,8 @@
 - daily_schedule_active: true
 - ramp_day: 2
 - daily_limit: 25
-- last_run_date: 2026-12-21
-- last_run_summary: "noon closeout 2026-12-21: applied=0; needs_me=Yobi reCAPTCHA; idle until 8am CT"
+- last_run_date: 2026-12-22
+- last_run_summary: "morning 2026-12-22: applied=0; needs_me=0; Yobi aged out; follow-up skips; noon closeout pending"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"

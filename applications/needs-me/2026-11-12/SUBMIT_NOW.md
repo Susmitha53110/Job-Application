@@ -1,8 +1,8 @@
-# SUBMIT NOW — 2026-12-21
+# SUBMIT NOW — 2026-12-22
 
 Window is OPEN. Submit company ATS only (never Easy Apply). Proof required.
 
-Ready-submits report: `/workspace/reports/2026-12-21/READY_SUBMITS.md`
+Ready-submits report: `/workspace/reports/2026-12-22/READY_SUBMITS.md`
 
 ## MongoDB — Senior Software Engineer, Database Integration & Observability
 - Ready now: **False**
@@ -10,7 +10,8 @@ Ready-submits report: `/workspace/reports/2026-12-21/READY_SUBMITS.md`
 - Kit: `/workspace/applications/ready/2026-11-14/MongoDB_SUBMIT_KIT.md`
 
 ### Blockers
-- MongoDB verification failed: age fail-closed: first_published=2026-11-05T14:17:34-05:00
+- Greenhouse questions fetch failed: HTTP Error 404: Not Found
+- MongoDB verification failed: HTTP Error 404: Not Found
 
 ## mux — Senior Data Engineer
 - Ready now: **False**

@@ -199,6 +199,10 @@ DEFAULT_GH_BOARDS = [
     "oscar",
     "aura798",
     "lendingtree",
+    # Boards from 2026-12-22 live web hunt
+    "prendiodbaprendiobioprocure",
+    "gyde",
+    "cortex",
 ]
 
 
@@ -502,6 +506,7 @@ DEFAULT_ASHBY_ORGS = [
     "beamimpact",
     "gravie",
     "bankjoy",
+    "ashby",
 ]
 
 DEFAULT_RIPPLING_BOARDS = [

@@ -2763,3 +2763,57 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-21 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | skipped
 2026-12-21 | FyerX | Senior Data Engineer | https://builtin.com/job/senior-data-engineer-databricks-pyspark-unity-catalog/13705344 | skipped
 2026-12-21 | VinLux Transport | Sr. Data Engineer | https://builtin.com/job/sr-data-engineer/13712127 | skipped
+2026-12-22 | Toast | Senior Analytics Engineer, Product Analytics  | https://careers.toasttab.com/jobs?gh_jid=8494903 | dry-run
+2026-12-22 | BetterHelp | Staff Data Engineer | https://job-boards.greenhouse.io/betterhelpcom/jobs/5510501008 | dry-run
+2026-12-22 | SoFi | Staff Software Engineer, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8236399003?gh_jid=8236399003 | dry-run
+2026-12-22 | SoFi | Staff Technical Project Manager, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8235926003?gh_jid=8235926003 | dry-run
+2026-12-22 | Alpaca  | Staff Data Engineer | https://job-boards.greenhouse.io/alpaca/jobs/6290796004 | dry-run
+2026-12-22 | Robots and Pencils | Staff Data Engineer - Semantic Layer/Ontology | https://job-boards.greenhouse.io/robotsandpencils/jobs/5509351008 | dry-run
+2026-12-22 | clera | Senior Data Integration Engineer | https://jobs.ashbyhq.com/Clera/6acda01e-7994-4ef5-a52b-e790de91ecd9 | dry-run
+2026-12-22 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | dry-run
+2026-12-22 | jobgether | Data Integration Senior Associate | https://jobs.lever.co/jobgether/0f535ebc-2ac4-4191-885a-a64e9bd0e8c6 | dry-run
+2026-12-22 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-22 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-22 | jobgether | Senior Product Manager – Enterprise Data Platform | https://jobs.lever.co/jobgether/c994983f-ea62-4d59-9c15-dd4e1f74cd3d | dry-run
+2026-12-22 | jobgether | Sr. Manager, Data Engineering | https://jobs.lever.co/jobgether/f167f85f-ab55-4f15-beec-9bca3e2ca2ab | dry-run
+2026-12-22 | Lazer Technologies | Senior Data Engineer, AI | https://builtin.com/job/senior-data-engineer-ai/13821041 | dry-run
+2026-12-22 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://builtin.com/job/senior-data-engineer-data-ai/13633191 | dry-run
+2026-12-22 | Magnite | Senior Data Engineer (Data Platforms & Distributed Processing) | https://builtin.com/job/senior-data-engineer-data-platforms-distributed-processing/13632830 | dry-run
+2026-12-22 | Procter & Gamble | Senior Data Engineer, Environment, Social, and Governance | https://builtin.com/job/senior-data-engineer-environment-social-and-governance/13827255 | dry-run
+2026-12-22 | American Red Cross | Senior Data Engineer, Pipelines and Sources | https://builtin.com/job/senior-data-engineer-pipelines-and-sources/13813398 | dry-run
+2026-12-22 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | dry-run
+2026-12-22 | Bright Vision Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13824679 | dry-run
+2026-12-22 | Prendio LLC | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13828489 | dry-run
+2026-12-22 | TopDog Law | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13831704 | dry-run
+2026-12-22 | Prominence Advisors | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13838445 | dry-run
+2026-12-22 | FM Talent | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13846090 | dry-run
+2026-12-22 | Anduril Industries | Production Master Data Engineer | https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007 | needs-me
+2026-12-22 | Talkiatry | Analytics Engineer | https://jobs.ashbyhq.com/talkiatry/75a5f6d7-bf9f-40a5-bde3-87e2d8ff8ad3 | needs-me
+2026-12-22 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | dry-run
+2026-12-22 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-22 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-22 | Lazer Technologies | Senior Data Engineer, AI | https://builtin.com/job/senior-data-engineer-ai/13821041 | dry-run
+2026-12-22 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://builtin.com/job/senior-data-engineer-data-ai/13633191 | dry-run
+2026-12-22 | Magnite | Senior Data Engineer (Data Platforms & Distributed Processing) | https://builtin.com/job/senior-data-engineer-data-platforms-distributed-processing/13632830 | dry-run
+2026-12-22 | Procter & Gamble | Senior Data Engineer, Environment, Social, and Governance | https://builtin.com/job/senior-data-engineer-environment-social-and-governance/13827255 | dry-run
+2026-12-22 | American Red Cross | Senior Data Engineer, Pipelines and Sources | https://builtin.com/job/senior-data-engineer-pipelines-and-sources/13813398 | dry-run
+2026-12-22 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | dry-run
+2026-12-22 | Bright Vision Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13824679 | dry-run
+2026-12-22 | Prendio LLC | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13828489 | dry-run
+2026-12-22 | TopDog Law | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13831704 | dry-run
+2026-12-22 | Prominence Advisors | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13838445 | dry-run
+2026-12-22 | FM Talent | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13846090 | dry-run
+2026-12-22 | Ashby | Data Engineer | https://jobs.ashbyhq.com/ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-22 | Ashby | Data Engineer | https://jobs.ashbyhq.com/ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-22 | Prendio | Senior Data Engineer | https://job-boards.greenhouse.io/prendiodbaprendiobioprocure/jobs/4562396009 | dry-run
+2026-12-22 | Yobi | Data Engineer - Platform | https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d | skipped: first_published 2026-12-11 older than 10d
+2026-12-22 | Prendio | Senior Data Engineer | https://job-boards.greenhouse.io/prendiodbaprendiobioprocure/jobs/4562396009 | skipped: required dbt and LLM-agent experience not on resume; auto score 9.0 overstated
+2026-12-22 | Ashby | Data Engineer | https://jobs.ashbyhq.com/ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | skipped: honest fit below 8.5 after orchestration, integration, event-modeling, and visualization gaps
+2026-12-22 | Procter & Gamble | Senior Data Engineer, ESG | https://builtin.com/job/senior-data-engineer-environment-social-and-governance/13827255 | skipped: Warsaw Poland
+2026-12-22 | American Red Cross | Senior Data Engineer, Pipelines and Sources | https://builtin.com/job/senior-data-engineer-pipelines-and-sources/13813398 | skipped: pay floor 110000 and 7+ years
+2026-12-22 | Bright Vision Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13824679 | skipped: staffing email apply; pay floor 115000
+2026-12-22 | Commerce | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13520401 | skipped: pay floor 111000
+2026-12-22 | FM Talent | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13846090 | skipped: public trust
+2026-12-22 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://builtin.com/job/senior-data-engineer-data-ai/13633191 | skipped: careers HTTP 410
+2026-12-22 | LendingTree | Senior Data Engineer | https://job-boards.greenhouse.io/lendingtree/jobs/8265347 | skipped: first_published 2026-10-08 older than 10d
+2026-12-22 | OLIPOP | Data Engineer | https://job-boards.greenhouse.io/olipop/jobs/8219929003 | skipped: first_published 2026-11-30 older than 10d
