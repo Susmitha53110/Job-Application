@@ -2817,3 +2817,59 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-22 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://builtin.com/job/senior-data-engineer-data-ai/13633191 | skipped: careers HTTP 410
 2026-12-22 | LendingTree | Senior Data Engineer | https://job-boards.greenhouse.io/lendingtree/jobs/8265347 | skipped: first_published 2026-10-08 older than 10d
 2026-12-22 | OLIPOP | Data Engineer | https://job-boards.greenhouse.io/olipop/jobs/8219929003 | skipped: first_published 2026-11-30 older than 10d
+2026-12-23 | Databricks | Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services) | https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002 | dry-run
+2026-12-23 | Toast | Senior Analytics Engineer, Product Analytics  | https://careers.toasttab.com/jobs?gh_jid=8494903 | dry-run
+2026-12-23 | BetterHelp | Staff Data Engineer | https://job-boards.greenhouse.io/betterhelpcom/jobs/5510501008 | dry-run
+2026-12-23 | SoFi | Staff Software Engineer, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8236399003?gh_jid=8236399003 | dry-run
+2026-12-23 | SoFi | Staff Technical Project Manager, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8235926003?gh_jid=8235926003 | dry-run
+2026-12-23 | Alpaca  | Staff Data Engineer | https://job-boards.greenhouse.io/alpaca/jobs/6290796004 | dry-run
+2026-12-23 | Robots and Pencils | Staff Data Engineer - Semantic Layer/Ontology | https://job-boards.greenhouse.io/robotsandpencils/jobs/5509351008 | dry-run
+2026-12-23 | clera | Senior Data Integration Engineer | https://jobs.ashbyhq.com/Clera/6acda01e-7994-4ef5-a52b-e790de91ecd9 | dry-run
+2026-12-23 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | dry-run
+2026-12-23 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-23 | jobgether | Data Integration Senior Associate | https://jobs.lever.co/jobgether/0f535ebc-2ac4-4191-885a-a64e9bd0e8c6 | dry-run
+2026-12-23 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-23 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-23 | jobgether | Senior Product Manager – Enterprise Data Platform | https://jobs.lever.co/jobgether/c994983f-ea62-4d59-9c15-dd4e1f74cd3d | dry-run
+2026-12-23 | jobgether | Sr. Manager, Data Engineering | https://jobs.lever.co/jobgether/f167f85f-ab55-4f15-beec-9bca3e2ca2ab | dry-run
+2026-12-23 | Boomi | Data Engineer I | https://builtin.com/job/data-engineer-i/13855843 | dry-run
+2026-12-23 | Ahold Delhaize USA | Data Engineer III - Finance, HR, and ESG | https://builtin.com/job/data-engineer-iii-finance-hr-and-esg/13859590 | dry-run
+2026-12-23 | Ahold Delhaize USA | Data Engineer III - Supply Chain | https://builtin.com/job/data-engineer-iii-supply-chain/13859597 | dry-run
+2026-12-23 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://builtin.com/job/senior-data-engineer-data-ai/13633191 | dry-run
+2026-12-23 | Magnite | Senior Data Engineer (Data Platforms & Distributed Processing) | https://builtin.com/job/senior-data-engineer-data-platforms-distributed-processing/13632830 | dry-run
+2026-12-23 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13864574 | dry-run
+2026-12-23 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867105 | dry-run
+2026-12-23 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867109 | dry-run
+2026-12-23 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867120 | dry-run
+2026-12-23 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13872794 | dry-run
+2026-12-23 | Atg | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13875124 | dry-run
+2026-12-23 | Anduril Industries | Production Master Data Engineer | https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007 | needs-me
+2026-12-23 | Talkiatry | Analytics Engineer | https://jobs.ashbyhq.com/talkiatry/75a5f6d7-bf9f-40a5-bde3-87e2d8ff8ad3 | needs-me
+2026-12-23 | Databricks | Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services) | https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002 | dry-run
+2026-12-23 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | dry-run
+2026-12-23 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-23 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-23 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-23 | Boomi | Data Engineer I | https://builtin.com/job/data-engineer-i/13855843 | dry-run
+2026-12-23 | Ahold Delhaize USA | Data Engineer III - Finance, HR, and ESG | https://builtin.com/job/data-engineer-iii-finance-hr-and-esg/13859590 | dry-run
+2026-12-23 | Ahold Delhaize USA | Data Engineer III - Supply Chain | https://builtin.com/job/data-engineer-iii-supply-chain/13859597 | dry-run
+2026-12-23 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://builtin.com/job/senior-data-engineer-data-ai/13633191 | dry-run
+2026-12-23 | Magnite | Senior Data Engineer (Data Platforms & Distributed Processing) | https://builtin.com/job/senior-data-engineer-data-platforms-distributed-processing/13632830 | dry-run
+2026-12-23 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13864574 | dry-run
+2026-12-23 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867105 | dry-run
+2026-12-23 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867109 | dry-run
+2026-12-23 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867120 | dry-run
+2026-12-23 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13872794 | dry-run
+2026-12-23 | Atg | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13875124 | dry-run
+2026-12-23 | Databricks | Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services) | https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002 | needs-me
+2026-12-23 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | needs-me
+2026-12-23 | Resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | skipped
+2026-12-23 | Clera | Data Engineer | https://jobs.ashbyhq.com/Clera/ef7478e0-78fc-4734-a365-cbf27f3432c5 | skipped
+2026-12-23 | Prendio | Senior Data Engineer | https://job-boards.greenhouse.io/prendiodbaprendiobioprocure/jobs/4562396009 | skipped
+2026-12-23 | Hewlett Packard Enterprise | Senior Data Engineer - Data & AI | https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Senior-Data-Engineer---Data---AI_1220013-2 | skipped
+2026-12-23 | Harris healthcare | Data Engineer | https://harriscomputer.wd3.myworkdayjobs.com/en-US/HTN/job/Data-Engineer_R0475576 | skipped
+2026-12-23 | EverCommerce | EverHealth - Data Engineer (Remote, US) | https://evercommerce.wd1.myworkdayjobs.com/en-US/EverCommerce_Careers/job/EverHealth---Data-Engineer--Remote--US-_R-106798 | skipped
+2026-12-23 | Atropos Health | Senior Data Engineer | https://jobs.ashbyhq.com/atroposhealth/604fbc74-e97f-4897-9ef6-dee4501f8981 | skipped
+2026-12-23 | Indicium AI | Data Engineer Consultant | https://job-boards.greenhouse.io/indiciumai/jobs/4967990101 | skipped
+2026-12-23 | Chiri | Data Engineer - Pharmacy Data & SQL Server | https://jobs.gem.com/chiri/am9icG9zdDqK3cKyxkdkheGnhIPbPfTF | skipped
+2026-12-23 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | skipped

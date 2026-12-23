@@ -507,6 +507,9 @@ DEFAULT_ASHBY_ORGS = [
     "gravie",
     "bankjoy",
     "ashby",
+    # Boards from 2026-12-23 live web hunt
+    "resend",
+    "livekit",
 ]
 
 DEFAULT_RIPPLING_BOARDS = [
