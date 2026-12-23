@@ -1,6 +1,6 @@
-# Status — 2026-12-23 (morning)
+# Status — 2026-12-23 (noon)
 
-Window: **OPEN** (08:00–12:00 America/Chicago). Follow-up finished. No qualifying company-ATS submit remains in the morning queue.
+Window: **CLOSED** (08:00–12:00 America/Chicago). Idle until 8:00 AM CT tomorrow.
 
 ## Scoreboard
 - Applied: **0** confirmed
@@ -10,17 +10,26 @@ Window: **OPEN** (08:00–12:00 America/Chicago). Follow-up finished. No qualify
 - Succeeded vs asked: **0 / 20–25**
 - Last confirmed application on file: Humana, 2026-11-27
 
-## Why nothing was submitted
-The hunt ran. Roles that looked close failed a standing gate: title, location, age, pay floor, citizenship, honest fit below 8.5, Jobgether, or Workday account creation.
-
-Ashby Data Engineer filled the form and stopped on reCAPTCHA. Honest review is below 8.5, so that CAPTCHA is not being handed over.
-
 ## Needs you
 None.
 
+## Closed / dropped
+- **Ashby Data Engineer** — honest fit below 8.5
+- **Resend Data Engineer** — required real-time warehouse and named ingestion/dbt not on the resume
+- **Clera Data Engineer** — U.S. citizenship required
+- **Prendio Senior Data Engineer** — required dbt and AI agents
+- **Ahold / ATG** — location or onsite gates outside Austin
+- **Miratech** — 6+ years, Airflow, and dbt
+- **HPE / Harris / EverHealth** — Workday
+- **LiveKit / Boomi / Magnite / OpenAI** — honest score below 8.5 or San Francisco
+
+## Inbox
+- No company application confirmation arrived today
+- Lensa Austin alerts are discovery only and were not applied after noon
+
 ## Resume note
-Using the base resume. The Optum/Citi final resume PDF is still not in the repo.
+- Using base resume. Optum/Citi final resume PDF still not in the repo.
 
 ## Timers
 - Exactly one 8am CT daily timer
-- Noon closeout timer is armed
+- Noon closeout fired; no more applies today
