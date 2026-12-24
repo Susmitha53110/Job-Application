@@ -2873,3 +2873,55 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-23 | Indicium AI | Data Engineer Consultant | https://job-boards.greenhouse.io/indiciumai/jobs/4967990101 | skipped
 2026-12-23 | Chiri | Data Engineer - Pharmacy Data & SQL Server | https://jobs.gem.com/chiri/am9icG9zdDqK3cKyxkdkheGnhIPbPfTF | skipped
 2026-12-23 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | skipped
+2026-12-24 | Toast | Senior Analytics Engineer, Product Analytics  | https://careers.toasttab.com/jobs?gh_jid=8494903 | dry-run
+2026-12-24 | BetterHelp | Staff Data Engineer | https://job-boards.greenhouse.io/betterhelpcom/jobs/5510501008 | dry-run
+2026-12-24 | SoFi | Staff Software Engineer, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8236399003?gh_jid=8236399003 | dry-run
+2026-12-24 | SoFi | Staff Technical Project Manager, Data Platforms - Cost Optimization | https://sofi.com/careers/job/8235926003?gh_jid=8235926003 | dry-run
+2026-12-24 | Alpaca  | Staff Data Engineer | https://job-boards.greenhouse.io/alpaca/jobs/6290796004 | dry-run
+2026-12-24 | Robots and Pencils | Staff Data Engineer - Semantic Layer/Ontology | https://job-boards.greenhouse.io/robotsandpencils/jobs/5509351008 | dry-run
+2026-12-24 | clera | Senior Data Integration Engineer | https://jobs.ashbyhq.com/Clera/6acda01e-7994-4ef5-a52b-e790de91ecd9 | dry-run
+2026-12-24 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | dry-run
+2026-12-24 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-24 | resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | dry-run
+2026-12-24 | livekit | Senior Data Engineer | https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6 | dry-run
+2026-12-24 | jobgether | Data Integration Senior Associate | https://jobs.lever.co/jobgether/0f535ebc-2ac4-4191-885a-a64e9bd0e8c6 | dry-run
+2026-12-24 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-24 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-24 | jobgether | Senior Product Manager – Enterprise Data Platform | https://jobs.lever.co/jobgether/c994983f-ea62-4d59-9c15-dd4e1f74cd3d | dry-run
+2026-12-24 | jobgether | Sr. Manager, Data Engineering | https://jobs.lever.co/jobgether/f167f85f-ab55-4f15-beec-9bca3e2ca2ab | dry-run
+2026-12-24 | Boomi | Data Engineer I | https://builtin.com/job/data-engineer-i/13855843 | dry-run
+2026-12-24 | Ahold Delhaize USA | Data Engineer III - Finance, HR, and ESG | https://builtin.com/job/data-engineer-iii-finance-hr-and-esg/13859590 | dry-run
+2026-12-24 | Ahold Delhaize USA | Data Engineer III - Supply Chain | https://builtin.com/job/data-engineer-iii-supply-chain/13859597 | dry-run
+2026-12-24 | Washington Metropolitan Area Transit Authority | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | dry-run
+2026-12-24 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867105 | dry-run
+2026-12-24 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867109 | dry-run
+2026-12-24 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867120 | dry-run
+2026-12-24 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13872794 | dry-run
+2026-12-24 | Anduril Industries | Production Master Data Engineer | https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007 | needs-me
+2026-12-24 | Talkiatry | Analytics Engineer | https://jobs.ashbyhq.com/talkiatry/75a5f6d7-bf9f-40a5-bde3-87e2d8ff8ad3 | needs-me
+2026-12-24 | openai | Data Engineer, People Innovation Labs | https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62 | dry-run
+2026-12-24 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-24 | resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | dry-run
+2026-12-24 | livekit | Senior Data Engineer | https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6 | dry-run
+2026-12-24 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-24 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-24 | Boomi | Data Engineer I | https://builtin.com/job/data-engineer-i/13855843 | dry-run
+2026-12-24 | Ahold Delhaize USA | Data Engineer III - Finance, HR, and ESG | https://builtin.com/job/data-engineer-iii-finance-hr-and-esg/13859590 | dry-run
+2026-12-24 | Ahold Delhaize USA | Data Engineer III - Supply Chain | https://builtin.com/job/data-engineer-iii-supply-chain/13859597 | dry-run
+2026-12-24 | Washington Metropolitan Area Transit Authority | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | dry-run
+2026-12-24 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867105 | dry-run
+2026-12-24 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867109 | dry-run
+2026-12-24 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867120 | dry-run
+2026-12-24 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13872794 | dry-run
+2026-12-24 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | needs-me
+2026-12-24 | Ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | skipped: honest fit below 8.5; reCAPTCHA not handed back
+2026-12-24 | Rezilient Health | Data Engineer | https://apply.workable.com/rezilient/j/4DBBA7680A/ | skipped: honest fit below 8.5; dbt or similar transformation framework not on resume
+2026-12-24 | Prominence Advisors | Senior Data Engineer | https://apply.workable.com/prominence-advisors/j/A04CB839B2/ | skipped: score 8.4; Airflow and dbt required
+2026-12-24 | Valtech | Data Engineer | https://job-boards.greenhouse.io/valtech/jobs/5087507101 | skipped: ML/MLOps consulting and Databricks certification required
+2026-12-24 | SmithRx | Senior Data Engineer | https://job-boards.greenhouse.io/smithrx/jobs/8978362002 | skipped: first published 2026-12-10 older than 10 days
+2026-12-24 | Zeta Global | Senior Data Engineer | https://job-boards.greenhouse.io/zetaglobal/jobs/6290539004 | skipped: first published 2026-12-11 older than 10 days
+2026-12-24 | Cardinal Health | Senior Data Engineer | https://jobs.cardinalhealth.com/search/jobdetails/senior-data-engineer/34de3cf6-0320-468a-8bf9-cd60563a1c27 | skipped: posted 2026-12-07 older than 10 days
+2026-12-24 | Salma Health | Data Engineer, Neuroimaging & Biomarkers | https://jobs.ashbyhq.com/salma-health/5256c59c-7e7e-42e4-a988-206fc6ad900f | skipped: remote states exclude Texas; MRI/EEG required
+2026-12-24 | WMATA | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | skipped: 100% onsite; 7+ years; score 7.9
+2026-12-24 | GDIT | Data Engineer - API / ETL | https://builtin.com/job/data-engineer-api-etl/13895478 | skipped: pay floor $106000; CMS Public Trust
+2026-12-24 | TIAG | Data Engineer | https://builtin.com/job/data-engineer/13929847 | skipped: US citizenship and security clearance required; FEMA/DHS
