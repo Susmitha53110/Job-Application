@@ -1,10 +1,10 @@
-# Needs you — 2026-12-25 morning
+# Needs you — 2026-12-25 noon
 
 Sponsorship answer on every form: **No**. Salary if asked: **120000**. LinkedIn if required: **N/A**.
 
 No role today needs a CAPTCHA, login, or uncovered form answer from you.
 
-Ashby Data Engineer stopped on a CAPTCHA and a possible-spam flag. Honest fit is below 8.5, so that form is not waiting on you.
+The apply window closed at 12:00 PM CT. No more applies today.
 
 Confirmed applications today: **0**. Last confirmed application on file remains Humana, 2026-11-27.
 
