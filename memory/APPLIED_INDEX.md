@@ -3025,3 +3025,10 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-26 | TTEC Digital | Senior Data Engineer - Microsoft Data & AI | https://jobs.lever.co/ttecdigital/600b7094-7733-4b4b-a5c7-7abb19392369 | skipped | first seen 2026-10-02 older than 10 days
 2026-12-26 | SolGenie | Senior Data Engineer | https://remotive.com/remote/jobs/data/senior-data-engineer-6980946 | skipped | US citizen or green card required
 2026-12-26 | Claritas Rx | Data Engineer | https://apply.workable.com/claritasrx/j/A4D4F1CE37/ | closed | Workable job still 404
+2026-12-26 | SiTime | Data Engineer | 10057 | https://job-boards.greenhouse.io/sitimecorporation/jobs/4509850009 | skipped | first_published 2026-11-19; Santa Clara
+2026-12-26 | Rain | Data Engineer | https://jobs.ashbyhq.com/rain/ded07333-555a-4b7b-a785-89e4761b6ab6 | skipped | published 2026-11-12; New York
+2026-12-26 | Block | Sales Compensation Systems & Data Engineer | https://job-boards.greenhouse.io/block/jobs/5485151008 | skipped | first_published 2026-11-17; sales commission systems required
+2026-12-26 | IGT | Engineer Data II | https://jobs.igt.com/job/Las-Vegas-Engineer-Data-II-NV-89113/1374762957/ | skipped | title II; posted 2026-12-10
+2026-12-26 | Harris Computer | Data Engineer | https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/Data-Engineer_R0475576-1 | skipped | pay floor 100000; Workday; LinkedIn listed as Harris Teeter
+2026-12-26 | Verisk | Data Engineer II | https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/verisk/job/5081 | skipped | title II; posted 2026-11-11; hybrid Jersey City and Lehi
+2026-12-26 | Superworq | Data Engineer | https://www.linkedin.com/jobs/view/4505245357 | skipped | staffing listing; not the hiring company ATS

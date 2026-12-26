@@ -1,6 +1,6 @@
-# Status — 2026-12-26 (morning)
+# Status — 2026-12-26 (noon)
 
-Window: **OPEN** (08:00–12:00 America/Chicago).
+Window: **CLOSED** (08:00–12:00 America/Chicago). Idle until 8:00 AM CT tomorrow.
 
 ## Scoreboard
 - Applied: **0** confirmed
@@ -11,16 +11,18 @@ Window: **OPEN** (08:00–12:00 America/Chicago).
 - Last confirmed application on file: Humana, 2026-11-27
 
 ## Needs you
-None. Ashby Data Engineer hit a CAPTCHA, but honest fit is below 8.5, so that form was not handed back.
-
-## Why no application went out
-- Daily hunt ran at 8:00 AM CT and found 19 roles
-- Follow-up rechecked company boards, Builtin, Lever, Ashby, Himalayas, and overnight alerts
-- No remaining role cleared title, location, age, pay, clearance, honest 8.5 match, and a company ATS that can be submitted
+None.
 
 ## Closed / dropped
 - **Ashby Data Engineer** — honest fit below 8.5; submit did not confirm
 - **Sedgwick Data Engineer** — 6 years, feature stores, generative AI pipelines; Workday
+- **SiTime Data Engineer | 10057** — posted 2026-11-19; Santa Clara
+- **Rain Data Engineer** — posted 2026-11-12; New York
+- **Block Sales Compensation Systems & Data Engineer** — posted 2026-11-17
+- **Harris Computer Data Engineer** — pay floor $100,000; Workday
+- **IGT Engineer Data II** — title II; posted 2026-12-10
+- **Verisk Data Engineer II** — title II; posted 2026-11-11; Jersey City and Lehi
+- **Superworq Data Engineer** — staffing listing
 - **Socure / Bluesight / Acxiom / TTEC Digital** — posted older than 10 days
 - **flexEngage / SunStrong** — employer posted date unavailable
 - **Dynamo Technologies** — US citizenship; pay floor $100,000
@@ -29,8 +31,8 @@ None. Ashby Data Engineer hit a CAPTCHA, but honest fit is below 8.5, so that fo
 - **Jobgether** — not the hiring company ATS
 
 ## Inbox
-- Lensa, Indeed, LinkedIn, ZipRecruiter, and Monster alerts were discovery only
-- No company confirmation arrived for a role this agent submitted today
+- No company application confirmation arrived today for a role this agent submitted
+- Jobright, Lensa, and LinkedIn alerts that arrived after the morning report were reviewed at noon and skipped
 - No Gmail reply from Susmitha
 
 ## Resume note
@@ -38,4 +40,4 @@ None. Ashby Data Engineer hit a CAPTCHA, but honest fit is below 8.5, so that fo
 
 ## Timers
 - Exactly one 8am CT daily timer
-- Noon closeout timer armed for 12:00 PM CT
+- Noon closeout fired; no more applies today
