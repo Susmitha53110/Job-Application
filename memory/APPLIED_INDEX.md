@@ -3032,3 +3032,50 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-26 | Harris Computer | Data Engineer | https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/Data-Engineer_R0475576-1 | skipped | pay floor 100000; Workday; LinkedIn listed as Harris Teeter
 2026-12-26 | Verisk | Data Engineer II | https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/verisk/job/5081 | skipped | title II; posted 2026-11-11; hybrid Jersey City and Lehi
 2026-12-26 | Superworq | Data Engineer | https://www.linkedin.com/jobs/view/4505245357 | skipped | staffing listing; not the hiring company ATS
+2026-12-27 | Toast | Senior Analytics Engineer, Product Analytics  | https://careers.toasttab.com/jobs?gh_jid=8494903 | dry-run
+2026-12-27 | BetterHelp | Staff Data Engineer | https://job-boards.greenhouse.io/betterhelpcom/jobs/5510501008 | dry-run
+2026-12-27 | Alpaca  | Staff Data Engineer | https://job-boards.greenhouse.io/alpaca/jobs/6290796004 | dry-run
+2026-12-27 | clera | Senior Data Integration Engineer | https://jobs.ashbyhq.com/Clera/6acda01e-7994-4ef5-a52b-e790de91ecd9 | dry-run
+2026-12-27 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-27 | resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | dry-run
+2026-12-27 | livekit | Senior Data Engineer | https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6 | dry-run
+2026-12-27 | jobgether | Fraud Data Analytics Lead, (Senior Consultant, Data & Analytics) | https://jobs.lever.co/jobgether/33dc1793-d5c5-4851-8d1f-1d68fec5653b | dry-run
+2026-12-27 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-27 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-27 | Boomi | Data Engineer I | https://builtin.com/job/data-engineer-i/13855843 | dry-run
+2026-12-27 | Ahold Delhaize USA | Data Engineer III - Finance, HR, and ESG | https://builtin.com/job/data-engineer-iii-finance-hr-and-esg/13859590 | dry-run
+2026-12-27 | Ahold Delhaize USA | Data Engineer III - Supply Chain | https://builtin.com/job/data-engineer-iii-supply-chain/13859597 | dry-run
+2026-12-27 | Cisco | Data Engineer- Supply Chain (Remote) | https://builtin.com/job/data-engineer-supply-chain-remote/13962961 | dry-run
+2026-12-27 | Washington Metropolitan Area Transit Authority | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | dry-run
+2026-12-27 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867105 | dry-run
+2026-12-27 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867120 | dry-run
+2026-12-27 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13872794 | dry-run
+2026-12-27 | Scholastic | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13962207 | dry-run
+2026-12-27 | Andromeda Systems Incorporated | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13971206 | dry-run
+2026-12-27 | Anduril Industries | Production Master Data Engineer | https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007 | needs-me
+2026-12-27 | Talkiatry | Analytics Engineer | https://jobs.ashbyhq.com/talkiatry/75a5f6d7-bf9f-40a5-bde3-87e2d8ff8ad3 | needs-me
+2026-12-27 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-27 | resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | dry-run
+2026-12-27 | livekit | Senior Data Engineer | https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6 | dry-run
+2026-12-27 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-27 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-27 | Boomi | Data Engineer I | https://builtin.com/job/data-engineer-i/13855843 | dry-run
+2026-12-27 | Ahold Delhaize USA | Data Engineer III - Finance, HR, and ESG | https://builtin.com/job/data-engineer-iii-finance-hr-and-esg/13859590 | dry-run
+2026-12-27 | Ahold Delhaize USA | Data Engineer III - Supply Chain | https://builtin.com/job/data-engineer-iii-supply-chain/13859597 | dry-run
+2026-12-27 | Cisco | Data Engineer- Supply Chain (Remote) | https://builtin.com/job/data-engineer-supply-chain-remote/13962961 | dry-run
+2026-12-27 | Washington Metropolitan Area Transit Authority | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | dry-run
+2026-12-27 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867105 | dry-run
+2026-12-27 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867120 | dry-run
+2026-12-27 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13872794 | dry-run
+2026-12-27 | Scholastic | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13962207 | dry-run
+2026-12-27 | Andromeda Systems Incorporated | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13971206 | dry-run
+2026-12-27 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | needs-me
+2026-12-27 | Ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | skipped | honest fit below 8.5; reCAPTCHA not handed back
+2026-12-27 | Andromeda Systems Incorporated | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13971206 | skipped | US citizenship and Secret clearance; Jacksonville onsite
+2026-12-27 | Miratech | Senior Data Engineer | https://jobs.smartrecruiters.com/Miratech1/744000168543036-senior-data-engineer | skipped | India locations; 6+ years, Airflow, and dbt
+2026-12-27 | Ahold Delhaize USA | Data Engineer III | https://aholddelhaizeusa.careerswithus.com/ | skipped | title III; hybrid Charlotte Salisbury or Quincy; official dates older than 10 days
+2026-12-27 | Apex Fintech Solutions | Data Engineer - Big Query | https://careers.apexfintechsolutions.com/jobs/technology/austin-texas-united-states-of-america/data-engineer-big-query/JR105266 | skipped | posted about 1 month ago; BigQuery administration; Workday
+2026-12-27 | NAVA Software Solutions | Senior Data Engineer | staffing | skipped | staffing contract; 6+ years Java or Scala and Airflow
+2026-12-27 | PROLIM | Data Engineer/ Systems Analyst - Databricks | https://lensa.com/job-v1/prolim-corporation/austin-tx/data-engineer/3bf242164009f180128b42854a3008a3 | skipped | title outside DE/Senior DE; contract; 8+ years; posted 2026-08-18
+2026-12-27 | RSM US | Senior Data Engineer | https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Senior-Data-Engineer_JR122278 | skipped | published 2026-11-06; pay floor 88900; Workday
+2026-12-27 | Claritas Rx | Data Engineer | https://apply.workable.com/claritasrx/j/A4D4F1CE37/ | closed | Workable job still 404
