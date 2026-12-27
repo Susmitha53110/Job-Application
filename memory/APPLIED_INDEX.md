@@ -3079,3 +3079,14 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-27 | PROLIM | Data Engineer/ Systems Analyst - Databricks | https://lensa.com/job-v1/prolim-corporation/austin-tx/data-engineer/3bf242164009f180128b42854a3008a3 | skipped | title outside DE/Senior DE; contract; 8+ years; posted 2026-08-18
 2026-12-27 | RSM US | Senior Data Engineer | https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Senior-Data-Engineer_JR122278 | skipped | published 2026-11-06; pay floor 88900; Workday
 2026-12-27 | Claritas Rx | Data Engineer | https://apply.workable.com/claritasrx/j/A4D4F1CE37/ | closed | Workable job still 404
+2026-12-27 | Plaid | Senior Data Engineer | https://jobs.ashbyhq.com/plaid/eeb094c3-da73-411e-8dda-b3f4ee397f97 | skipped | published 2026-09-03; hybrid San Francisco and Seattle; dbt and Airflow
+2026-12-27 | SmartRent | Data Engineer | https://job-boards.greenhouse.io/smartrent/jobs/6250702004 | skipped | first_published 2026-11-12; Phoenix; 5+ years Databricks Unity Catalog Lakeflow Asset Bundles
+2026-12-27 | eNGINE | Data Engineer | staffing | skipped | staffing; 6+ years; Kafka or Confluent; posted more than 30 days
+2026-12-27 | Meta | Data Engineer, Product Analytics | https://www.metacareers.com/profile/job_details/1283364266159062/ | skipped | posted date unavailable; Meta Careers not daily auto-submit
+2026-12-27 | Walmart | Data Engineer III | https://walmart.wd504.myworkdayjobs.com/ | skipped | title III; Bentonville; Workday
+2026-12-27 | Spear AI | Data Engineer, Platform | https://jobs.ashbyhq.com/spear-ai/a1623f72-f162-474e-9eb2-9e7640c5a0ed | skipped | US citizenship and Secret clearance; published 2026-12-11
+2026-12-27 | HireHawk | Senior Data Engineer | https://apply.workable.com/hirehawk/j/167C0C0C22/ | skipped | staffing; 8+ years
+2026-12-27 | Dragos | Senior Data Engineer | https://job-boards.greenhouse.io/dragos/jobs/5372226008 | skipped | first_published 2026-08-25; 5+ years
+2026-12-27 | Digital Envoy | Senior Data Engineer | https://recruiting.paylocity.com/recruiting/Jobs/Details/4750572 | skipped | 10+ years; Scala; Airflow; Paylocity
+2026-12-27 | Team Velocity Marketing | Senior / Mid-Level Data Engineer | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4627566 | skipped | title not strictly DE/Senior DE; Paylocity; required AI qualifications not on resume
+2026-12-27 | Lazer Technologies | Senior Data Engineer, AI | https://builtin.com/job/senior-data-engineer-ai/13821041 | skipped | honest score 7.8 on 2026-12-22; Lensa pay floor 106000

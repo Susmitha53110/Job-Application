@@ -1,11 +1,11 @@
-# Status — 2026-12-27 (morning)
+# Status — 2026-12-27 (noon)
 
-Window: **OPEN** until 12:00 PM CT.
+Window: **CLOSED**. Outside apply window. Idle until next 8:00 AM CT.
 
 ## Scoreboard
 - Applied: **0** confirmed
 - Unconfirmed: **0**
-- Skipped: **25** daily hunt, plus follow-up skips
+- Skipped: **25** daily hunt, plus follow-up and noon skips
 - Needs me: **0**
 - Succeeded vs asked: **0 / 20–25**
 - Last confirmed application on file: Humana, 2026-11-27
@@ -17,15 +17,17 @@ None.
 - **Ashby Data Engineer** — honest fit below 8.5; submit did not confirm
 - **Andromeda Systems Senior Data Engineer** — US citizenship and Secret clearance; Jacksonville onsite
 - **Miratech Senior Data Engineer** — India locations; 6+ years, Airflow, and dbt
-- **Ahold Data Engineer III** — title III; Charlotte, Salisbury, or Quincy hybrid
-- **Apex Fintech Data Engineer - Big Query** — posted about 1 month ago; BigQuery administration; Workday
-- **Cisco Data Engineer- Supply Chain** — 7+ years, Linux/Edge, Workday
-- **Scholastic Senior Data Engineer** — New York commuting distance
+- **Plaid Senior Data Engineer** — published 2026-09-03; hybrid San Francisco and Seattle
+- **SmartRent Data Engineer** — posted 2026-11-12; Phoenix
+- **Dragos Senior Data Engineer** — posted 2026-08-25
+- **Spear AI Data Engineer, Platform** — citizenship and Secret clearance
+- **Digital Envoy Senior Data Engineer** — 10+ years, Scala, and Airflow; Paylocity
+- **Apex Fintech Data Engineer - Big Query** — posted about 1 month ago; Workday
 - **Jobgether** — not the hiring company ATS
 - **Claritas Rx Data Engineer** — Workable listing still returns 404
 
 ## Inbox
-- Overnight Lensa, Indeed, ZipRecruiter, and Monster alerts had no Data Engineer or Senior Data Engineer role that cleared every gate
+- Later Jobright, Lensa, and LinkedIn alerts had no Data Engineer or Senior Data Engineer role that cleared every gate
 - No company application confirmation arrived for a role this agent submitted
 - No Gmail reply from Susmitha
 
@@ -34,4 +36,4 @@ None.
 
 ## Timers
 - Exactly one 8am CT daily timer
-- Noon closeout armed for 12:00 PM CT
+- Noon one-shot fired and is no longer listed
