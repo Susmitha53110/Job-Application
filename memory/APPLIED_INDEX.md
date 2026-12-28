@@ -3126,3 +3126,14 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-28 | Levi, Ray & Shoup | Data Engineer - Mid Level | company listing | skipped | contract-to-hire; $38-$50/hour; dbt; permanent work authorization
 2026-12-28 | Clera | Data Engineer | company board | skipped | US citizenship required
 2026-12-28 | Solace | Data Engineer | company board | skipped | published 2026-12-07
+2026-12-28 | Samsara | Data Engineer | https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530 | skipped | first published 2026-06-09; pay starts at $99,365
+2026-12-28 | Samsara | Senior Data Engineer II | https://www.samsara.com/company/careers/roles/8039914?gh_jid=8039914 | skipped | first published 2026-07-10; 10+ years; locations CA, Chicago, Houston
+2026-12-28 | Gainwell Technologies | Data Engineer, Advisor | https://jobs.gainwelltechnologies.com/job/Any-city-Data-Engineer%2C-Advisor-MD-99999/1460748400/ | skipped | ETL analyst role; pay starts at $90,900; QNXT
+2026-12-28 | Ford Motor Company | Data Engineer | https://www.careers.ford.com/en/job/dearborn/data-engineer/48560/104092291632 | skipped | hybrid Dearborn; posted 2026-12-02; onsite 4 days; pay starts at $85,400
+2026-12-28 | WorkOS | Data Engineer | https://jobs.ashbyhq.com/workos/26377b4d-b392-4fd7-b813-10c2920299f9 | skipped | published 2026-10-06
+2026-12-28 | Joko | Data Engineer (Senior / Staff level) | https://jobs.ashbyhq.com/joko/40c27ae8-4225-4656-99e9-c86fe05feb62 | skipped | Staff title; France; posted 2026-12-02
+2026-12-28 | itD | Senior Data Engineer | https://job-boards.greenhouse.io/itd/jobs/4552786009 | skipped | 8-month contract; hybrid Menlo Park; $60-$65/hour
+2026-12-28 | DataSpring | Sr. Data Engineer | https://ats.rippling.com/dataspring/jobs/2a5053f3-3978-43b7-8e98-c27655171439 | skipped | 8+ years; posted about 27 days ago
+2026-12-28 | USAA | Senior Data Engineer | https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Senior-Data-Engineer_R0123029 | skipped | hybrid San Antonio, Plano, or Phoenix; posted 2026-12-04; no sponsorship
+2026-12-28 | West Coast Consulting | Senior Data Engineer / Data Platform Engineer | https://www.dice.com/job-detail/992c0a89-bda6-41a2-b205-b34b2b7dc4eb | skipped | staffing; posted more than 30 days ago; 8+ years; Kafka and Airflow
+2026-12-28 | Beacon Health System | Senior Data Engineer | careers search | skipped | official search returned no matching job at noon
