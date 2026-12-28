@@ -1,0 +1,12 @@
+Motive fill-only dry check
+URL: https://job-boards.greenhouse.io/gomotive/jobs/8980059002
+Email: dsusmitha55@gmail.com
+DOM email: dsusmitha55@gmail.com
+DOM name: Susmitha Chowdary
+DOM phone: (913) 207-3787
+DOM consent: None
+DOM selects: ['+1', 'Austin, Texas, United States', 'Yes', 'No', 'LinkedIn', 'Female', 'No', 'Asian', 'I am not a protected veteran']
+DOM textareas: [{'id': 'question_39514397002', 'len': 0, 'head': ''}, {'id': 'g-recaptcha-response-100000', 'len': 0, 'head': ''}]
+DOM inputs_extra: [{'id': 'country', 'len': 0, 'head': ''}, {'id': 'candidate-location', 'len': 0, 'head': ''}, {'id': 'question_39514390002', 'len': 0, 'head': ''}, {'id': 'question_39514391002', 'len': 0, 'head': ''}, {'id': 'question_39514392002', 'len': 3, 'head': 'N/A'}, {'id': 'question_39514398002', 'len': 0, 'head': ''}, {'id': 'question_39514399002', 'len': 8, 'head': 'Susmitha'}, {'id': 'gender', 'len': 0, 'head': ''}, {'id': 'hispanic_ethnicity', 'len': 0, 'head': ''}, {'id': 'race', 'len': 0, 'head': ''}, {'id': 'veteran_status', 'len': 0, 'head': ''}]
+identity_ok: True
+No Submit clicked.
