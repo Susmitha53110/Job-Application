@@ -6,7 +6,13 @@ from pathlib import Path
 
 from . import paths
 from .ats_hunt import hunt_all
-from .log_writer import append_applied_index, append_log_row, load_applied_urls, url_already_applied
+from .log_writer import (
+    append_applied_index,
+    append_log_row,
+    load_applied_urls,
+    load_review_rejected_urls,
+    url_already_applied,
+)
 from .curve_apply import evaluate_curve_gate, write_gate_report
 from .morning_run import readiness_report, CURVE_URL
 from .process_job import JobPacket, process_job
@@ -267,6 +273,7 @@ def run_daily(*, day: str | None = None, dry: bool = False) -> dict:
     # Process new hunt hits into dry-run packets for later / in-window auto-submit
     resume = _load_resume()
     applied_urls = load_applied_urls()
+    rejected_urls = load_review_rejected_urls()
     hunt_auto: list[JobPacket] = []
     daily_limit = 25
     try:
@@ -286,6 +293,9 @@ def run_daily(*, day: str | None = None, dry: bool = False) -> dict:
         url_l = (job.url or "").lower()
         if url_already_applied(job.url or job.apply_url or "", applied_urls):
             skipped.append(f"{job.company} / {job.title} — already applied")
+            continue
+        if url_already_applied(job.url or job.apply_url or "", rejected_urls):
+            skipped.append(f"{job.company} / {job.title} — rejected on earlier honest JD review")
             continue
         # Company ATS only — skip contractor marketplaces / aggregator apply links
         # Note: "visa support will not be provided" is OK — Memory sponsorship=No / F1-OPT.
@@ -483,6 +493,9 @@ def run_daily(*, day: str | None = None, dry: bool = False) -> dict:
                 break
             if url_already_applied(item.url, applied_urls):
                 skipped.append(f"{item.company} / {item.role} — already applied")
+                continue
+            if url_already_applied(item.url, rejected_urls):
+                skipped.append(f"{item.company} / {item.role} — rejected on earlier honest JD review")
                 continue
             ats = (item.ats or detect_ats(item.url) or "").lower()
             if ats not in {"greenhouse", "ashby"}:

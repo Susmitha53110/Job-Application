@@ -111,6 +111,28 @@ def load_applied_urls() -> set[str]:
     return out
 
 
+def load_review_rejected_urls() -> set[str]:
+    """URLs a manual JD review rejected on honest fit.
+
+    The keyword score can clear 8.5 on roles the review rejects, so a review
+    rejection has to outrank it or the role is resubmitted every morning.
+    """
+    path = paths.APPLIED_INDEX
+    if not path.exists():
+        return set()
+    out: set[str] = set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        parts = [p.strip() for p in line.split("|")]
+        if line.startswith("#") or len(parts) < 5:
+            continue
+        status = " ".join(parts[4:]).lower()
+        if status.startswith("skipped") and "honest" in status:
+            norm = _normalize_job_url(parts[3])
+            if norm:
+                out.add(norm)
+    return out
+
+
 def url_already_applied(url: str, applied: set[str] | None = None) -> bool:
     """True if this job URL (or same Greenhouse/Ashby job id) was already applied."""
     import re
