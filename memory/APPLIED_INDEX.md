@@ -3137,3 +3137,55 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-28 | USAA | Senior Data Engineer | https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Senior-Data-Engineer_R0123029 | skipped | hybrid San Antonio, Plano, or Phoenix; posted 2026-12-04; no sponsorship
 2026-12-28 | West Coast Consulting | Senior Data Engineer / Data Platform Engineer | https://www.dice.com/job-detail/992c0a89-bda6-41a2-b205-b34b2b7dc4eb | skipped | staffing; posted more than 30 days ago; 8+ years; Kafka and Airflow
 2026-12-28 | Beacon Health System | Senior Data Engineer | careers search | skipped | official search returned no matching job at noon
+2026-12-29 | Alpaca  | Staff Data Engineer | https://job-boards.greenhouse.io/alpaca/jobs/6290796004 | dry-run
+2026-12-29 | clera | Senior Data Integration Engineer | https://jobs.ashbyhq.com/Clera/6acda01e-7994-4ef5-a52b-e790de91ecd9 | dry-run
+2026-12-29 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-29 | resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | dry-run
+2026-12-29 | livekit | Senior Data Engineer | https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6 | dry-run
+2026-12-29 | jobgether | Fraud Data Analytics Lead, (Senior Consultant, Data & Analytics) | https://jobs.lever.co/jobgether/33dc1793-d5c5-4851-8d1f-1d68fec5653b | dry-run
+2026-12-29 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-29 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-29 | Connexus Credit Union | Business Intelligence Data Engineer | https://builtin.com/job/business-intelligence-data-engineer/13984539 | dry-run
+2026-12-29 | Booz Allen Hamilton | Cyber Data Engineer | https://builtin.com/job/cyber-data-engineer/13985555 | dry-run
+2026-12-29 | Boomi | Data Engineer I | https://builtin.com/job/data-engineer-i/13855843 | dry-run
+2026-12-29 | Ahold Delhaize USA | Data Engineer III - Finance, HR, and ESG | https://builtin.com/job/data-engineer-iii-finance-hr-and-esg/13859590 | dry-run
+2026-12-29 | Ahold Delhaize USA | Data Engineer III - Supply Chain | https://builtin.com/job/data-engineer-iii-supply-chain/13859597 | dry-run
+2026-12-29 | Vista Innovative Solutions, LLC | Research Data Engineer Support Services | https://builtin.com/job/research-data-engineer-support-services/13995024 | dry-run
+2026-12-29 | Washington Metropolitan Area Transit Authority | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | dry-run
+2026-12-29 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867105 | dry-run
+2026-12-29 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867109 | dry-run
+2026-12-29 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867120 | dry-run
+2026-12-29 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13872794 | dry-run
+2026-12-29 | Scholastic | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13962207 | dry-run
+2026-12-29 | Andromeda Systems Incorporated | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13971206 | dry-run
+2026-12-29 | Datavail | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13974576 | dry-run
+2026-12-29 | resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | dry-run
+2026-12-29 | livekit | Senior Data Engineer | https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6 | dry-run
+2026-12-29 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/5f6b1712-90b8-42bf-81ad-b2c482e6cc35 | dry-run
+2026-12-29 | jobgether | Senior Data Engineer | https://jobs.lever.co/jobgether/cab2eb58-1001-4cb8-84c9-41757135ec06 | dry-run
+2026-12-29 | Connexus Credit Union | Business Intelligence Data Engineer | https://builtin.com/job/business-intelligence-data-engineer/13984539 | dry-run
+2026-12-29 | Booz Allen Hamilton | Cyber Data Engineer | https://builtin.com/job/cyber-data-engineer/13985555 | dry-run
+2026-12-29 | Boomi | Data Engineer I | https://builtin.com/job/data-engineer-i/13855843 | dry-run
+2026-12-29 | Ahold Delhaize USA | Data Engineer III - Finance, HR, and ESG | https://builtin.com/job/data-engineer-iii-finance-hr-and-esg/13859590 | dry-run
+2026-12-29 | Ahold Delhaize USA | Data Engineer III - Supply Chain | https://builtin.com/job/data-engineer-iii-supply-chain/13859597 | dry-run
+2026-12-29 | Vista Innovative Solutions, LLC | Research Data Engineer Support Services | https://builtin.com/job/research-data-engineer-support-services/13995024 | dry-run
+2026-12-29 | Washington Metropolitan Area Transit Authority | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | dry-run
+2026-12-29 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867105 | dry-run
+2026-12-29 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867109 | dry-run
+2026-12-29 | Miratech | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13867120 | dry-run
+2026-12-29 | LiveKit | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13872794 | dry-run
+2026-12-29 | Scholastic | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13962207 | dry-run
+2026-12-29 | Andromeda Systems Incorporated | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13971206 | dry-run
+2026-12-29 | Connexus Credit Union | Business Intelligence Data Engineer | https://builtin.com/job/business-intelligence-data-engineer/13984539 | skipped | honest fit below 8.5; Power BI and BI development focus; requires BI tools and credit union vendors such as MeridianLink, nCino, Fiserv
+2026-12-29 | Booz Allen Hamilton | Cyber Data Engineer | https://builtin.com/job/cyber-data-engineer/13985555 | skipped | honest fit below 8.5; Lead role requiring 8+ years
+2026-12-29 | Vista Innovative Solutions, LLC | Research Data Engineer Support Services | https://builtin.com/job/research-data-engineer-support-services/13995024 | skipped | requires CAC eligibility and a T1 government investigation
+2026-12-29 | IBM | Data Engineer-Data Platforms | https://careers.ibm.com/careers/JobDetail?jobId=144169 | skipped | posted 2026-12-04 or earlier; requires NLP and analytics libraries
+2026-12-29 | Bold Orange | Snowflake Data Engineer | https://builtin.com/job/snowflake-data-engineer/13853979 | skipped | honest fit below 8.5; requires dbt and RAG/GenAI; pay starts at $95,000
+2026-12-29 | Capital Technology Group | DevOps/Data Engineer | https://builtin.com/job/devops-data-engineer/13959869 | skipped | US citizenship and Public Trust required
+2026-12-29 | Nordic Global | Digital Product Data Engineer | https://himalayas.app/companies/nordic-global/jobs/digital-product-data-engineer | skipped | honest fit below 8.5; requires 3 years each of Azure Data Factory, Azure Databricks, Power BI, and 2 years of Azure Functions
+2026-12-29 | Strata Decision Technology | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13828221 | skipped | honest fit below 8.5; Chicago; requires dbt, Dagster, and AI coding agents
+2026-12-29 | ID Plans | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13857613 | skipped | honest fit below 8.5; Tampa; requires production dbt
+2026-12-29 | Ryan | Data Engineer - Data Platforms & AI | https://builtin.com/job/data-engineer-data-platforms-ai/13947818 | skipped | located in Media, PA; requires SSIS
+2026-12-29 | Oddball | Data Engineer | https://job-boards.greenhouse.io/oddball/jobs/8213810003 | skipped | first published 2026-11-21; pay starts at $100,000
+2026-12-29 | Arch Systems, LLC | Health IT Data Engineer | https://www.dice.com/job-detail/91ee361d-1a0c-4e5c-9c08-6af4abd6bad8 | skipped | advertised since 2026-12-02; federal client; no company application page found
+2026-12-29 | Sparibis, LLC | Data Engineer | https://www.dice.com/job-detail/2f8696d8-d228-42fc-a37c-d772a84ffd45 | skipped | US citizenship and Secret clearance required

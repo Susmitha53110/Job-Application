@@ -1,8 +1,8 @@
-# SUBMIT NOW — 2026-12-28
+# SUBMIT NOW — 2026-12-29
 
-Window is OPEN. Submit company ATS only (never Easy Apply). Proof required.
+PREPARE / frozen packet. Submit only 08:00–12:00 America/Chicago. Never Easy Apply.
 
-Ready-submits report: `/workspace/reports/2026-12-28/READY_SUBMITS.md`
+Ready-submits report: `/workspace/reports/2026-12-29/READY_SUBMITS.md`
 
 ## MongoDB — Senior Software Engineer, Database Integration & Observability
 - Ready now: **False**
