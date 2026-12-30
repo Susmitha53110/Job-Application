@@ -3189,3 +3189,5 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-29 | Oddball | Data Engineer | https://job-boards.greenhouse.io/oddball/jobs/8213810003 | skipped | first published 2026-11-21; pay starts at $100,000
 2026-12-29 | Arch Systems, LLC | Health IT Data Engineer | https://www.dice.com/job-detail/91ee361d-1a0c-4e5c-9c08-6af4abd6bad8 | skipped | advertised since 2026-12-02; federal client; no company application page found
 2026-12-29 | Sparibis, LLC | Data Engineer | https://www.dice.com/job-detail/2f8696d8-d228-42fc-a37c-d772a84ffd45 | skipped | US citizenship and Secret clearance required
+2026-12-29 | CGI | Senior Data Engineer | https://cgi.njoyn.com/corp/xweb/xweb.asp?BRID=1356505&Jobid=J1226-0084&NTKN=c&Page=JobDetails&clid=21001&lang=1 | skipped | requires 3+ years hands-on Azure Databricks; third-party copy dated 2026-12-08; pay starts at $72,500
+2026-12-29 | CGI | Senior Data Engineer | https://cgi.njoyn.com/corp/xweb/xweb.asp?JobId=J1226-2034&NTKN=c&clid=21001&lang=1&page=JobDetails | skipped | US citizenship required; hybrid in Maryland

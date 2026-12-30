@@ -1,6 +1,6 @@
-# Status — 2026-12-29 (morning)
+# Status — 2026-12-29 (closeout)
 
-Window: **OPEN** until 12:00 PM CT.
+Window for Dec 29: **CLOSED**. Closeout written late, at about 8:00 AM CT on Dec 30.
 
 ## Scoreboard
 - Applied: **0** confirmed
@@ -15,11 +15,10 @@ Window: **OPEN** until 12:00 PM CT.
 - Last application confirmed by this agent: Humana, 2026-11-27
 
 ## Needs you
-- Make the GitHub repository private. See `for-susmitha/NEEDS_ME.md`.
+- AgreeYa recruiter message, CGI optional self-apply, and repository visibility. See `for-susmitha/NEEDS_ME.md`.
 
 ## Resume note
 - Using base resume. Optum/Citi final resume PDF still not in the repo.
-- Today's tailored resumes were not committed because the repository is public.
 
 ## Timers
-- One 8am CT daily timer, and a one-shot noon timer for today
+- One 8am CT daily timer
