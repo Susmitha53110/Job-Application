@@ -6,6 +6,7 @@ Both forms have a reCAPTCHA, so the agent did not submit them. Tailored resumes 
 - https://www.judge.com/jobs/details/1168516/
 - Permanent, US remote, Central time preferred, $125,000-$150,000, posted Dec 23
 - Score 9.0/10. SQL, Python, Spark, Azure Data Factory, production support. Microsoft Fabric is not on your resume; the posting accepts comparable cloud platforms.
+- Gaps: it asks for 5+ years and your resume says nearly 5. dbt is preferred, not required, and is not on your resume. The 9.0 is a keyword score.
 - Judge Group is a staffing agency.
 - Irvine Technology Corporation advertises what looks like the same opening. Apply through only one of them.
 
