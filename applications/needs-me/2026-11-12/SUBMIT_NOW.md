@@ -1,8 +1,8 @@
-# SUBMIT NOW — 2026-12-29
+# SUBMIT NOW — 2026-12-30
 
 PREPARE / frozen packet. Submit only 08:00–12:00 America/Chicago. Never Easy Apply.
 
-Ready-submits report: `/workspace/reports/2026-12-29/READY_SUBMITS.md`
+Ready-submits report: `/workspace/reports/2026-12-30/READY_SUBMITS.md`
 
 ## MongoDB — Senior Software Engineer, Database Integration & Observability
 - Ready now: **False**

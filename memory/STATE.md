@@ -8,8 +8,8 @@
 - daily_schedule_active: true
 - ramp_day: 2
 - daily_limit: 25
-- last_run_date: 2026-12-29
-- last_run_summary: "noon closeout 2026-12-29 (written late, Dec 30 8am CT): applied=0; unconfirmed=0; no role cleared the gates"
+- last_run_date: 2026-12-30
+- last_run_summary: "morning 2026-12-30: applied=0; 2 forms need Susmitha (reCAPTCHA); noon closeout pending"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"

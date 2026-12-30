@@ -3191,3 +3191,54 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-29 | Sparibis, LLC | Data Engineer | https://www.dice.com/job-detail/2f8696d8-d228-42fc-a37c-d772a84ffd45 | skipped | US citizenship and Secret clearance required
 2026-12-29 | CGI | Senior Data Engineer | https://cgi.njoyn.com/corp/xweb/xweb.asp?BRID=1356505&Jobid=J1226-0084&NTKN=c&Page=JobDetails&clid=21001&lang=1 | skipped | requires 3+ years hands-on Azure Databricks; third-party copy dated 2026-12-08; pay starts at $72,500
 2026-12-29 | CGI | Senior Data Engineer | https://cgi.njoyn.com/corp/xweb/xweb.asp?JobId=J1226-2034&NTKN=c&clid=21001&lang=1&page=JobDetails | skipped | US citizenship required; hybrid in Maryland
+2026-12-30 | Alpaca  | Staff Data Engineer | https://job-boards.greenhouse.io/alpaca/jobs/6290796004 | dry-run
+2026-12-30 | clera | Senior Data Integration Engineer | https://jobs.ashbyhq.com/Clera/6acda01e-7994-4ef5-a52b-e790de91ecd9 | dry-run
+2026-12-30 | ashby | Data Engineer | https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | dry-run
+2026-12-30 | resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | dry-run
+2026-12-30 | livekit | Senior Data Engineer | https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6 | dry-run
+2026-12-30 | Booz Allen Hamilton | Cyber Data Engineer | https://builtin.com/job/cyber-data-engineer/13985555 | dry-run
+2026-12-30 | Booz Allen Hamilton | Data Engineer | https://builtin.com/job/data-engineer/14013085 | dry-run
+2026-12-30 | Booz Allen Hamilton | Data Engineer | https://builtin.com/job/data-engineer/14013088 | dry-run
+2026-12-30 | Bright Vision Technologies | Data Engineer | https://builtin.com/job/data-engineer/14014369 | dry-run
+2026-12-30 | The Leading Hotels of the World | Data Engineer | https://builtin.com/job/data-engineer/14019232 | dry-run
+2026-12-30 | Allegiant | Data Engineer | https://builtin.com/job/data-engineer/14027358 | dry-run
+2026-12-30 | Vista Innovative Solutions, LLC | Research Data Engineer Support Services | https://builtin.com/job/research-data-engineer-support-services/13995024 | dry-run
+2026-12-30 | Corporate Tools LLC | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14027670 | dry-run
+2026-12-30 | Booz Allen Hamilton | Software Data Engineer | https://builtin.com/job/software-data-engineer/14013105 | dry-run
+2026-12-30 | Washington Metropolitan Area Transit Authority | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | dry-run
+2026-12-30 | Scholastic | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13962207 | dry-run
+2026-12-30 | Andromeda Systems Incorporated | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13971206 | dry-run
+2026-12-30 | Datavail | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13974576 | dry-run
+2026-12-30 | Bright Vision Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14014350 | dry-run
+2026-12-30 | VivSoft Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14014849 | dry-run
+2026-12-30 | resend | Data Engineer | https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b | dry-run
+2026-12-30 | livekit | Senior Data Engineer | https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6 | dry-run
+2026-12-30 | Booz Allen Hamilton | Data Engineer | https://builtin.com/job/data-engineer/14013085 | dry-run
+2026-12-30 | Booz Allen Hamilton | Data Engineer | https://builtin.com/job/data-engineer/14013088 | dry-run
+2026-12-30 | Bright Vision Technologies | Data Engineer | https://builtin.com/job/data-engineer/14014369 | dry-run
+2026-12-30 | The Leading Hotels of the World | Data Engineer | https://builtin.com/job/data-engineer/14019232 | dry-run
+2026-12-30 | Allegiant | Data Engineer | https://builtin.com/job/data-engineer/14027358 | dry-run
+2026-12-30 | Vista Innovative Solutions, LLC | Research Data Engineer Support Services | https://builtin.com/job/research-data-engineer-support-services/13995024 | dry-run
+2026-12-30 | Corporate Tools LLC | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14027670 | dry-run
+2026-12-30 | Booz Allen Hamilton | Software Data Engineer | https://builtin.com/job/software-data-engineer/14013105 | dry-run
+2026-12-30 | Washington Metropolitan Area Transit Authority | Senior Data Engineer RCMP | https://builtin.com/job/senior-data-engineer-rcmp/13896392 | dry-run
+2026-12-30 | Scholastic | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13962207 | dry-run
+2026-12-30 | Andromeda Systems Incorporated | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/13971206 | dry-run
+2026-12-30 | Bright Vision Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14014350 | dry-run
+2026-12-30 | VivSoft Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14014849 | dry-run
+2026-12-30 | Judge Group | Sr. Data Engineer | https://www.judge.com/jobs/details/1168516/ | dry-run
+2026-12-30 | Bright Vision Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14014350 | skipped | requires 6+ years; pay floor 115000
+2026-12-30 | Corporate Tools LLC | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14027670 | skipped | honest fit below 8.5; requires 2+ years full stack, 2+ years Redshift, 4+ years Postgres RDS
+2026-12-30 | Allegiant | Data Engineer | https://builtin.com/job/data-engineer/14027358 | skipped | hybrid 2 days a week, not Austin; requires Redshift and SQL Server
+2026-12-30 | The Leading Hotels of the World | Data Engineer | https://builtin.com/job/data-engineer/14019232 | skipped | hybrid New York City; requires Redshift, Airflow, dbt
+2026-12-30 | VivSoft Technologies | Senior Data Engineer | https://builtin.com/job/senior-data-engineer/14014849 | skipped | Public Trust; 8+ years; Salesforce architecture
+2026-12-30 | Booz Allen Hamilton | Data Engineer | https://builtin.com/job/data-engineer/14013085 | skipped | Secret clearance required
+2026-12-30 | Booz Allen Hamilton | Data Engineer | https://builtin.com/job/data-engineer/14013088 | skipped | TS/SCI clearance required
+2026-12-30 | Booz Allen Hamilton | Software Data Engineer | https://builtin.com/job/software-data-engineer/14013105 | skipped | TS/SCI clearance required
+2026-12-30 | Cognizant | AWS Data Engineer | https://careers.cognizant.com/us-en/jobs/00071646941/aws-data-engineer/ | skipped | honest fit below 8.5; requires Redshift, EMR, Lake Formation, Iceberg, streaming, and CloudFormation or CDK
+2026-12-30 | Amazon | Data Engineer II, Amazon Health Services | https://www.amazon.jobs/en/jobs/10634516/data-engineer-ii-amazon-health-services | skipped | honest fit below 8.5; Austin; basic qualification requires building and administering Tableau
+2026-12-30 | Highmark Health | Senior Data Engineer | https://careers.highmarkhealth.org/senior-data-engineer/job/J290406 | skipped | posted 2026-12-17, older than 10 days; pay starts at $102,700
+2026-12-30 | Nimble Gravity | Senior Data Engineer (US only) | https://job-boards.greenhouse.io/nimblegravity/jobs/4737855005 | skipped | first published 2026-09-28; requires Kafka, Event Hubs, Synapse, and leading a team
+2026-12-30 | Clasp | Senior Data Engineer | https://jobs.ashbyhq.com/clasp-group/6b17e24f-e898-421a-977f-c41791845df6 | skipped | posted about 2026-11-19; requires deep dbt
+2026-12-30 | Judge Group | Sr. Data Engineer | https://www.judge.com/jobs/details/1168516/ | needs-me | agency; reCAPTCHA on form; resume prepared
+2026-12-30 | Bright Vision Technologies | Data Engineer | https://brightvisiontechnologies.applytojob.com/apply/O9f7RNMPst/Data-Engineer | needs-me | pay range $115,000-$165,000; consulting firm; reCAPTCHA on form; resume prepared
