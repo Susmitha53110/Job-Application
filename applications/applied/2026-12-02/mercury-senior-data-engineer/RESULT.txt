@@ -1,0 +1,10 @@
+status=needs-me
+thank=False
+captcha=True
+url=https://job-boards.greenhouse.io/mercury/jobs/6275936004
+email=dsusmitha55@gmail.com
+company=Mercury
+role=Senior Data Engineer
+score_b=9.8
+sponsorship=No
+apply_url=https://job-boards.greenhouse.io/mercury/jobs/6275936004
