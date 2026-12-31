@@ -1,6 +1,6 @@
-# Status — 2026-12-30 (morning)
+# Status — 2026-12-30 (closeout, written late)
 
-Window: **OPEN** until 12:00 PM CT.
+Window: **CLOSED**. This closeout was written at about 12:05 PM CT on Dec 31.
 
 ## Scoreboard
 - Applied: **0** confirmed
@@ -15,11 +15,11 @@ Window: **OPEN** until 12:00 PM CT.
 - Last application confirmed by this agent: Humana, 2026-11-27
 
 ## Needs you
-- See `for-susmitha/NEEDS_ME.md`.
+- See `for-susmitha/NEEDS_ME.md`. Both application pages were still up at this closeout.
 
 ## Resume note
 - Using base resume. Optum/Citi final resume PDF still not in the repo.
 - Tailored resumes were not committed because the repository is public.
 
 ## Timers
-- One 8am CT daily timer, and a one-shot noon timer for today
+- One 8am CT daily timer

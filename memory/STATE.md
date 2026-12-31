@@ -9,7 +9,7 @@
 - ramp_day: 2
 - daily_limit: 25
 - last_run_date: 2026-12-30
-- last_run_summary: "morning 2026-12-30: applied=0; 2 forms need Susmitha (reCAPTCHA); noon closeout pending"
+- last_run_summary: "closeout 2026-12-30 written late on 2026-12-31: applied=0; 2 forms still need Susmitha"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"
