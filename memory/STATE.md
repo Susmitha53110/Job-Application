@@ -8,8 +8,8 @@
 - daily_schedule_active: true
 - ramp_day: 2
 - daily_limit: 25
-- last_run_date: 2026-12-30
-- last_run_summary: "closeout 2026-12-30 written late on 2026-12-31: applied=0; 2 forms still need Susmitha"
+- last_run_date: 2026-12-31
+- last_run_summary: "noon 2026-12-31: morning run missed; applied=0; window closed; 2 forms still need Susmitha"
 - timezone: America/Chicago
 - window_start: "08:00"
 - window_end: "12:00"

@@ -3242,3 +3242,14 @@ Deduped source of truth for prior attempts. One logical row per company+role+url
 2026-12-30 | Clasp | Senior Data Engineer | https://jobs.ashbyhq.com/clasp-group/6b17e24f-e898-421a-977f-c41791845df6 | skipped | posted about 2026-11-19; requires deep dbt
 2026-12-30 | Judge Group | Sr. Data Engineer | https://www.judge.com/jobs/details/1168516/ | needs-me | agency; reCAPTCHA on form; resume prepared
 2026-12-30 | Bright Vision Technologies | Data Engineer | https://brightvisiontechnologies.applytojob.com/apply/O9f7RNMPst/Data-Engineer | needs-me | pay range $115,000-$165,000; consulting firm; reCAPTCHA on form; resume prepared
+2026-12-31 | GovCIO | Data Engineer (Remote) | https://careers.govcio.com/careers-home/jobs/12495?lang=en-us | skipped | Public Trust required; 8+ years; Palantir Foundry
+2026-12-31 | GovCIO | Database Engineer (Remote) | https://govcio.com/jobs/database-engineer-remote/ | skipped | Public Trust required; 12+ years; Power BI
+2026-12-31 | GovCIO | GIS Data Engineer | https://careers.govcio.com/careers-home/jobs/13799?lang=en-us | skipped | title is GIS Data Engineer; Public Trust; 8+ years
+2026-12-31 | Motive | Senior Data Engineer | https://job-boards.greenhouse.io/gomotive/jobs/8980059002 | skipped | first published 2026-12-15, older than 10 days; requires dbt and Airflow or Dagster; hybrid Austin among other cities
+2026-12-31 | Fundrise | Data Engineer | Indeed alert 2026-12-31 | skipped | hybrid Washington DC; contract and full-time listed
+2026-12-31 | Podium | Data Engineer | https://job-boards.greenhouse.io/podium81/jobs/8439924 | skipped | same Greenhouse posting first indexed 2026-12-04; Lensa estimate $86,000-$105,000
+2026-12-31 | Jack Henry | Data Engineer II | LinkedIn alert 2026-12-30 | skipped | Louisville, KY
+2026-12-31 | St. Jude Children's Research Hospital | Data Engineer II | LinkedIn alert 2026-12-30 | skipped | Memphis
+2026-12-31 | Samsara | Data Engineer | Jobright alert 2026-12-31 | skipped | same older remote posting previously skipped; pay starts at $99,000
+2026-12-31 | Judge Group | Sr. Data Engineer | https://www.judge.com/jobs/details/1168516/ | needs-me | still open; agency; reCAPTCHA; carried from Dec 30
+2026-12-31 | Bright Vision Technologies | Data Engineer | https://brightvisiontechnologies.applytojob.com/apply/O9f7RNMPst/Data-Engineer | needs-me | still open; pay starts at $115,000; reCAPTCHA; carried from Dec 30
